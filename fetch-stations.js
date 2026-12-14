@@ -437,6 +437,12 @@ function countPermanentlyFailedStations(stations) {
     return stations.filter(s => s && s.fetchStatus === 'failed' && s.fetchAttempts >= MAX_RETRIES).length;
 }
 
+/** Percentage of stations that failed permanently. */
+function permanentFailurePercent(stations) {
+    if (!Array.isArray(stations) || stations.length === 0) return 0;
+    return (countPermanentlyFailedStations(stations) / stations.length) * 100;
+}
+
 
 /**
  * Processes stations for the current run, respecting request and time limits.
@@ -688,23 +694,21 @@ async function updateLatestCompleteOutput() {
             console.log(`Latest state file found: ${latestStateFilePath}`);
             currentStations = await loadState(latestStateFilePath); // Attempt to load
             if (currentStations) {
-                const totalCount = currentStations.length;
-                const permFailedCount = countPermanentlyFailedStations(currentStations);
-                const permFailedPercent = totalCount > 0 ? (permFailedCount / totalCount) * 100 : 0;
                 const isLatestComplete = isStateComplete(currentStations);
                 const latestTimestamp = getTimestampFromFilename(stateFiles[0]);
                 const latestDate = parseTimestamp(latestTimestamp);
+                const latestOutputFilePath = path.join(OUTPUT_DIR, `${OUTPUT_FILENAME_PREFIX}${latestTimestamp}${FILENAME_SUFFIX}`);
+                const permFailedPercent = permanentFailurePercent(currentStations);
 
-                // Decide if we need to continue processing this state
-                // Continue if it's NOT complete, OR if it IS complete but EXCEEDS the failure threshold (meaning it wasn't 'good enough' last time)
-                const needsProcessing = !isLatestComplete || (isLatestComplete && permFailedPercent > PERMANENT_FAILURE_THRESHOLD_PERCENT);
-
-                if (needsProcessing) {
+                if (!isLatestComplete) {
                     startNewRun = false;
                     currentStateFilePath = latestStateFilePath;
-                    currentOutputFilePath = path.join(OUTPUT_DIR, `${OUTPUT_FILENAME_PREFIX}${latestTimestamp}${FILENAME_SUFFIX}`);
-                    const reason = !isLatestComplete ? "incomplete" : `exceeded failure threshold (${permFailedPercent.toFixed(1)}% > ${PERMANENT_FAILURE_THRESHOLD_PERCENT}%)`;
-                    console.log(`Continuing run from ${latestTimestamp} (${reason})...`);
+                    currentOutputFilePath = latestOutputFilePath;
+                    console.log(`Continuing run from ${latestTimestamp} (incomplete)...`);
+                } else if (permFailedPercent > PERMANENT_FAILURE_THRESHOLD_PERCENT) {
+                    // Nothing is left to retry in a complete state, so continuing it would fail the same way forever.
+                    console.warn(`Latest run ${latestTimestamp} is complete but exceeded the failure threshold (${permFailedPercent.toFixed(1)}% > ${PERMANENT_FAILURE_THRESHOLD_PERCENT}%). Starting a fresh run.`);
+                    startNewRun = true;
                 } else if (latestDate) { // State is complete AND within failure threshold
                     const daysAgo = (new Date() - latestDate) / (1000 * 60 * 60 * 24);
                     if (daysAgo < MIN_INTERVAL_DAYS_IF_COMPLETE) {
