@@ -243,6 +243,7 @@ async function saveFinalOutput(finalStations, outputPath) {
 /** Cleans and normalizes the state data. */
 function createCleanedOutputData(state) {
     return state.map(station => {
+        if (station.fetchStatus === 'removed') return null; // Deleted from the station list during the run
         let outputStation;
         const baseId = parseInt(station.id, 10); // Define baseId once here
         if (isNaN(baseId)) {
@@ -272,7 +273,7 @@ function createCleanedOutputData(state) {
                 cityId: null,
                 districtId: null,
                 sockets: Array.isArray(station.sockets) ? station.sockets.map(s => {
-                    const socketId = parseInt(s.id, 10);
+                    const socketId = parseInt(s?.id, 10); // The station list can contain null sockets
                     return isNaN(socketId) ? null : {id: socketId};
                 }).filter(s => s !== null) : []
             };
@@ -435,6 +436,40 @@ function hasPermanentlyFailedStations(stations) {
 function countPermanentlyFailedStations(stations) {
     if (!Array.isArray(stations)) return 0;
     return stations.filter(s => s && s.fetchStatus === 'failed' && s.fetchAttempts >= MAX_RETRIES).length;
+}
+
+/** Percentage of stations that failed permanently. */
+function permanentFailurePercent(stations) {
+    if (!Array.isArray(stations) || stations.length === 0) return 0;
+    return (countPermanentlyFailedStations(stations) / stations.length) * 100;
+}
+
+/**
+ * Marks permanently failed stations that are no longer in the station list as 'removed'.
+ * A run takes days and works from the list fetched when it started; the details endpoint
+ * returns HTTP 500 for stations deleted since then, which would otherwise count as failures.
+ * Removed stations do not count toward the failure threshold and are left out of the output.
+ * @returns {Promise<number>} How many stations were marked removed (0 if the list could not be fetched).
+ */
+async function markRemovedStations(stations) {
+    if (!hasPermanentlyFailedStations(stations)) return 0;
+    console.log("\nRe-checking permanently failed stations against the current station list...");
+    let listedIds;
+    try {
+        listedIds = new Set((await fetchStationList()).map(s => s.id));
+    } catch (error) {
+        console.warn("   Could not fetch the station list. Failed stations stay counted as failures.");
+        return 0;
+    }
+    let removedCount = 0;
+    for (const station of stations) {
+        if (station && station.fetchStatus === 'failed' && station.fetchAttempts >= MAX_RETRIES && !listedIds.has(station.id)) {
+            station.fetchStatus = 'removed';
+            removedCount++;
+        }
+    }
+    console.log(`   ${removedCount} of the failed stations are no longer listed; marked as removed.`);
+    return removedCount;
 }
 
 
@@ -688,23 +723,29 @@ async function updateLatestCompleteOutput() {
             console.log(`Latest state file found: ${latestStateFilePath}`);
             currentStations = await loadState(latestStateFilePath); // Attempt to load
             if (currentStations) {
-                const totalCount = currentStations.length;
-                const permFailedCount = countPermanentlyFailedStations(currentStations);
-                const permFailedPercent = totalCount > 0 ? (permFailedCount / totalCount) * 100 : 0;
                 const isLatestComplete = isStateComplete(currentStations);
                 const latestTimestamp = getTimestampFromFilename(stateFiles[0]);
                 const latestDate = parseTimestamp(latestTimestamp);
+                const latestOutputFilePath = path.join(OUTPUT_DIR, `${OUTPUT_FILENAME_PREFIX}${latestTimestamp}${FILENAME_SUFFIX}`);
 
-                // Decide if we need to continue processing this state
-                // Continue if it's NOT complete, OR if it IS complete but EXCEEDS the failure threshold (meaning it wasn't 'good enough' last time)
-                const needsProcessing = !isLatestComplete || (isLatestComplete && permFailedPercent > PERMANENT_FAILURE_THRESHOLD_PERCENT);
+                // A complete state over the threshold may count deleted stations as failures
+                // (states written before 'removed' existed); re-check them before deciding.
+                if (isLatestComplete && permanentFailurePercent(currentStations) > PERMANENT_FAILURE_THRESHOLD_PERCENT) {
+                    if (await markRemovedStations(currentStations) > 0) {
+                        await saveState(currentStations, latestStateFilePath, latestOutputFilePath);
+                    }
+                }
+                const permFailedPercent = permanentFailurePercent(currentStations);
 
-                if (needsProcessing) {
+                if (!isLatestComplete) {
                     startNewRun = false;
                     currentStateFilePath = latestStateFilePath;
-                    currentOutputFilePath = path.join(OUTPUT_DIR, `${OUTPUT_FILENAME_PREFIX}${latestTimestamp}${FILENAME_SUFFIX}`);
-                    const reason = !isLatestComplete ? "incomplete" : `exceeded failure threshold (${permFailedPercent.toFixed(1)}% > ${PERMANENT_FAILURE_THRESHOLD_PERCENT}%)`;
-                    console.log(`Continuing run from ${latestTimestamp} (${reason})...`);
+                    currentOutputFilePath = latestOutputFilePath;
+                    console.log(`Continuing run from ${latestTimestamp} (incomplete)...`);
+                } else if (permFailedPercent > PERMANENT_FAILURE_THRESHOLD_PERCENT) {
+                    // Nothing is left to retry in a complete state, so continuing it would fail the same way forever.
+                    console.warn(`Latest run ${latestTimestamp} is complete but exceeded the failure threshold (${permFailedPercent.toFixed(1)}% > ${PERMANENT_FAILURE_THRESHOLD_PERCENT}%). Starting a fresh run.`);
+                    startNewRun = true;
                 } else if (latestDate) { // State is complete AND within failure threshold
                     const daysAgo = (new Date() - latestDate) / (1000 * 60 * 60 * 24);
                     if (daysAgo < MIN_INTERVAL_DAYS_IF_COMPLETE) {
@@ -767,6 +808,10 @@ async function updateLatestCompleteOutput() {
             }
 
             // --- Determine Exit Code (Threshold Logic) ---
+            // Don't count stations deleted from the list since this run started as failures
+            if (await markRemovedStations(currentStations) > 0) {
+                await saveState(currentStations, currentStateFilePath, currentOutputFilePath);
+            }
             const totalStations = currentStations.length;
             const permanentlyFailedCount = countPermanentlyFailedStations(currentStations);
             const permanentlyFailedPercent = totalStations > 0 ? (permanentlyFailedCount / totalStations) * 100 : 0;
@@ -797,6 +842,7 @@ async function updateLatestCompleteOutput() {
             const pendingCount = validStations.filter(s => s.fetchStatus === 'pending').length;
             const retryableCount = validStations.filter(s => s.fetchStatus === 'failed' && s.fetchAttempts < MAX_RETRIES).length;
             const successCount = validStations.filter(s => s.fetchStatus === 'success').length;
+            const removedCount = validStations.filter(s => s.fetchStatus === 'removed').length;
             // Permanently failed count already calculated
 
             console.log("\n--- Fetch Summary ---");
@@ -808,6 +854,7 @@ async function updateLatestCompleteOutput() {
             console.log(`Pending (Not Attempted): ${pendingCount}`);
             console.log(`Needs Retry in Future Run (${retryableCount} stations)`);
             console.log(`Permanently Failed (${permanentlyFailedCount} stations)`);
+            console.log(`Removed from Station List During Run (${removedCount} stations)`);
             console.log("---------------------\n");
 
 
