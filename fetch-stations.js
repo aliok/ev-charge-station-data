@@ -273,7 +273,7 @@ function createCleanedOutputData(state) {
                 cityId: null,
                 districtId: null,
                 sockets: Array.isArray(station.sockets) ? station.sockets.map(s => {
-                    const socketId = parseInt(s.id, 10);
+                    const socketId = parseInt(s?.id, 10); // The station list can contain null sockets
                     return isNaN(socketId) ? null : {id: socketId};
                 }).filter(s => s !== null) : []
             };
