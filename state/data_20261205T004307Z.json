@@ -1055894,7 +1055894,7 @@
         "id": 615290
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T05:53:21.141Z",
     "details": null,
@@ -1087943,7 +1087943,7 @@
         "id": 627570
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T05:53:21.858Z",
     "details": null,
@@ -1139406,7 +1139406,7 @@
         "id": 630236
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T05:53:22.579Z",
     "details": null,
@@ -1154723,7 +1154723,7 @@
         "id": 631078
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T05:53:23.298Z",
     "details": null,
@@ -1182599,7 +1182599,7 @@
         "id": 632612
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:49.275Z",
     "details": null,
@@ -1182623,7 +1182623,7 @@
         "id": 632616
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:49.959Z",
     "details": null,
@@ -1182641,7 +1182641,7 @@
         "id": 632618
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:50.642Z",
     "details": null,
@@ -1182659,7 +1182659,7 @@
         "id": 632620
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:51.326Z",
     "details": null,
@@ -1182677,7 +1182677,7 @@
         "id": 632622
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:52.010Z",
     "details": null,
@@ -1182695,7 +1182695,7 @@
         "id": 632624
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:52.690Z",
     "details": null,
@@ -1182713,7 +1182713,7 @@
         "id": 632626
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:53.370Z",
     "details": null,
@@ -1182731,7 +1182731,7 @@
         "id": 632628
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:54.052Z",
     "details": null,
@@ -1182752,7 +1182752,7 @@
         "id": 632631
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:54.734Z",
     "details": null,
@@ -1182770,7 +1182770,7 @@
         "id": 632633
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:55.418Z",
     "details": null,
@@ -1182788,7 +1182788,7 @@
         "id": 632635
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:56.964Z",
     "details": null,
@@ -1182806,7 +1182806,7 @@
         "id": 632637
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:57.646Z",
     "details": null,
@@ -1182824,7 +1182824,7 @@
         "id": 632639
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:58.327Z",
     "details": null,
@@ -1182848,7 +1182848,7 @@
         "id": 632643
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:59.010Z",
     "details": null,
@@ -1182869,7 +1182869,7 @@
         "id": 632646
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:05:59.694Z",
     "details": null,
@@ -1182887,7 +1182887,7 @@
         "id": 632648
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:00.376Z",
     "details": null,
@@ -1182908,7 +1182908,7 @@
         "id": 632651
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:01.060Z",
     "details": null,
@@ -1182926,7 +1182926,7 @@
         "id": 632653
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:01.744Z",
     "details": null,
@@ -1182944,7 +1182944,7 @@
         "id": 632655
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:02.427Z",
     "details": null,
@@ -1182962,7 +1182962,7 @@
         "id": 632657
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:03.110Z",
     "details": null,
@@ -1182980,7 +1182980,7 @@
         "id": 632659
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:04.646Z",
     "details": null,
@@ -1182998,7 +1182998,7 @@
         "id": 632661
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:05.328Z",
     "details": null,
@@ -1183019,7 +1183019,7 @@
         "id": 632666
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:06.012Z",
     "details": null,
@@ -1183037,7 +1183037,7 @@
         "id": 632668
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:06.695Z",
     "details": null,
@@ -1183055,7 +1183055,7 @@
         "id": 632670
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:07.375Z",
     "details": null,
@@ -1183073,7 +1183073,7 @@
         "id": 632672
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:08.057Z",
     "details": null,
@@ -1183091,7 +1183091,7 @@
         "id": 632674
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:08.740Z",
     "details": null,
@@ -1183109,7 +1183109,7 @@
         "id": 632676
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:09.421Z",
     "details": null,
@@ -1183127,7 +1183127,7 @@
         "id": 632678
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:10.106Z",
     "details": null,
@@ -1183145,7 +1183145,7 @@
         "id": 632680
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:10.787Z",
     "details": null,
@@ -1183163,7 +1183163,7 @@
         "id": 632682
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:12.290Z",
     "details": null,
@@ -1183184,7 +1183184,7 @@
         "id": 632685
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:12.973Z",
     "details": null,
@@ -1183205,7 +1183205,7 @@
         "id": 632688
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:13.656Z",
     "details": null,
@@ -1183259,7 +1183259,7 @@
         "id": 632702
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:14.340Z",
     "details": null,
@@ -1183277,7 +1183277,7 @@
         "id": 632704
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:15.020Z",
     "details": null,
@@ -1183295,7 +1183295,7 @@
         "id": 632706
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:15.701Z",
     "details": null,
@@ -1183313,7 +1183313,7 @@
         "id": 632712
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:16.383Z",
     "details": null,
@@ -1183331,7 +1183331,7 @@
         "id": 632721
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:17.064Z",
     "details": null,
@@ -1183349,7 +1183349,7 @@
         "id": 632723
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:17.747Z",
     "details": null,
@@ -1183373,7 +1183373,7 @@
         "id": 632727
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:18.432Z",
     "details": null,
@@ -1183391,7 +1183391,7 @@
         "id": 632729
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:20.017Z",
     "details": null,
@@ -1183409,7 +1183409,7 @@
         "id": 632731
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:20.702Z",
     "details": null,
@@ -1183427,7 +1183427,7 @@
         "id": 632744
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:21.390Z",
     "details": null,
@@ -1183445,7 +1183445,7 @@
         "id": 632746
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:22.072Z",
     "details": null,
@@ -1183463,7 +1183463,7 @@
         "id": 632748
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:22.752Z",
     "details": null,
@@ -1183487,7 +1183487,7 @@
         "id": 632754
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:23.436Z",
     "details": null,
@@ -1183505,7 +1183505,7 @@
         "id": 632756
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:24.118Z",
     "details": null,
@@ -1183523,7 +1183523,7 @@
         "id": 632758
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:24.800Z",
     "details": null,
@@ -1183541,7 +1183541,7 @@
         "id": 632760
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:25.484Z",
     "details": null,
@@ -1183559,7 +1183559,7 @@
         "id": 632762
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:26.164Z",
     "details": null,
@@ -1183577,7 +1183577,7 @@
         "id": 632764
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:27.633Z",
     "details": null,
@@ -1183595,7 +1183595,7 @@
         "id": 632766
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:28.316Z",
     "details": null,
@@ -1183619,7 +1183619,7 @@
         "id": 632770
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:28.999Z",
     "details": null,
@@ -1183643,7 +1183643,7 @@
         "id": 632774
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:29.684Z",
     "details": null,
@@ -1183661,7 +1183661,7 @@
         "id": 632776
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:30.366Z",
     "details": null,
@@ -1183685,7 +1183685,7 @@
         "id": 632780
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:31.054Z",
     "details": null,
@@ -1183703,7 +1183703,7 @@
         "id": 632782
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:31.740Z",
     "details": null,
@@ -1183908,7 +1183908,7 @@
         "id": 632792
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:32.424Z",
     "details": null,
@@ -1183926,7 +1183926,7 @@
         "id": 632794
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:33.104Z",
     "details": null,
@@ -1183944,7 +1183944,7 @@
         "id": 632796
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:33.787Z",
     "details": null,
@@ -1184995,7 +1184995,7 @@
         "id": 632846
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:35.279Z",
     "details": null,
@@ -1187319,7 +1187319,7 @@
         "id": 633192
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:35.960Z",
     "details": null,
@@ -1188218,7 +1188218,7 @@
         "id": 633221
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:36.642Z",
     "details": null,
@@ -1189044,7 +1189044,7 @@
         "id": 633336
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:37.325Z",
     "details": null,
@@ -1191642,7 +1191642,7 @@
         "id": 633453
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:38.007Z",
     "details": null,
@@ -1191660,7 +1191660,7 @@
         "id": 633455
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:38.690Z",
     "details": null,
@@ -1191675,7 +1191675,7 @@
         "id": 633456
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:39.372Z",
     "details": null,
@@ -1191690,7 +1191690,7 @@
         "id": 633457
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:40.054Z",
     "details": null,
@@ -1191708,7 +1191708,7 @@
         "id": 633459
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:40.736Z",
     "details": null,
@@ -1191723,7 +1191723,7 @@
         "id": 633460
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:41.418Z",
     "details": null,
@@ -1191738,7 +1191738,7 @@
         "id": 633461
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:42.912Z",
     "details": null,
@@ -1194198,7 +1194198,7 @@
         "id": 633640
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:43.592Z",
     "details": null,
@@ -1199641,7 +1199641,7 @@
         "id": 634042
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:44.273Z",
     "details": null,
@@ -1201939,7 +1201939,7 @@
         "id": 634179
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:44.955Z",
     "details": null,
@@ -1202334,7 +1202334,7 @@
         "id": 634189
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:45.638Z",
     "details": null,
@@ -1203064,7 +1203064,7 @@
         "id": 644217
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:46.321Z",
     "details": null,
@@ -1203853,7 +1203853,7 @@
         "id": 644277
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:47.001Z",
     "details": null,
@@ -1204160,7 +1204160,7 @@
         "id": 644320
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:47.685Z",
     "details": null,
@@ -1205357,7 +1205357,7 @@
         "id": 644365
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:48.367Z",
     "details": null,
@@ -1206208,7 +1206208,7 @@
         "id": 644477
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:49.048Z",
     "details": null,
@@ -1207336,7 +1207336,7 @@
         "id": 644527
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:50.551Z",
     "details": null,
@@ -1207354,7 +1207354,7 @@
         "id": 644529
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:51.235Z",
     "details": null,
@@ -1207786,7 +1207786,7 @@
         "id": 644549
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:51.917Z",
     "details": null,
@@ -1218853,7 +1218853,7 @@
         "id": 645138
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:52.598Z",
     "details": null,
@@ -1218871,7 +1218871,7 @@
         "id": 645140
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:53.282Z",
     "details": null,
@@ -1222096,7 +1222096,7 @@
         "id": 645280
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:53.964Z",
     "details": null,
@@ -1232095,7 +1232095,7 @@
         "id": 645749
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:54.648Z",
     "details": null,
@@ -1232297,7 +1232297,7 @@
         "id": 645756
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:55.330Z",
     "details": null,
@@ -1251862,7 +1251862,7 @@
         "id": 646798
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:56.012Z",
     "details": null,
@@ -1255555,7 +1255555,7 @@
         "id": 647005
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:56.693Z",
     "details": null,
@@ -1255573,7 +1255573,7 @@
         "id": 647007
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:58.183Z",
     "details": null,
@@ -1262310,7 +1262310,7 @@
         "id": 647265
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:58.866Z",
     "details": null,
@@ -1279643,7 +1279643,7 @@
         "id": 648158
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:06:59.559Z",
     "details": null,
@@ -1279667,7 +1279667,7 @@
         "id": 648162
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:07:00.241Z",
     "details": null,
@@ -1279685,7 +1279685,7 @@
         "id": 648164
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:07:00.923Z",
     "details": null,
@@ -1279963,7 +1279963,7 @@
         "id": 648336
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:07:01.606Z",
     "details": null,
@@ -1280123,7 +1280123,7 @@
         "id": 648357
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:07:02.294Z",
     "details": null,
@@ -1291189,7 +1291189,7 @@
         "id": 648709
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:07:02.978Z",
     "details": null,
@@ -1296055,7 +1296055,7 @@
         "id": 648886
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-10T22:07:03.669Z",
     "details": null,
@@ -1299831,7 +1299831,7 @@
         "id": 649000
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:49.134Z",
     "details": null,
@@ -1304887,7 +1304887,7 @@
         "id": 649263
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:49.856Z",
     "details": null,
@@ -1305060,7 +1305060,7 @@
         "id": 649269
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:50.577Z",
     "details": null,
@@ -1317450,7 +1317450,7 @@
         "id": 650284
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:51.295Z",
     "details": null,
@@ -1334461,7 +1334461,7 @@
         "id": 651435
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:52.014Z",
     "details": null,
@@ -1334491,7 +1334491,7 @@
         "id": 651441
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:52.735Z",
     "details": null,
@@ -1336336,7 +1336336,7 @@
         "id": 651525
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:53.452Z",
     "details": null,
@@ -1336354,7 +1336354,7 @@
         "id": 651527
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:54.171Z",
     "details": null,
@@ -1336372,7 +1336372,7 @@
         "id": 651531
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:54.891Z",
     "details": null,
@@ -1336390,7 +1336390,7 @@
         "id": 651535
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:55.608Z",
     "details": null,
@@ -1349168,7 +1349168,7 @@
         "id": 652311
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:57.163Z",
     "details": null,
@@ -1351497,7 +1351497,7 @@
         "id": 652438
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:57.881Z",
     "details": null,
@@ -1352812,7 +1352812,7 @@
         "id": 652518
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:58.605Z",
     "details": null,
@@ -1352830,7 +1352830,7 @@
         "id": 652520
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:42:59.324Z",
     "details": null,
@@ -1360317,7 +1360317,7 @@
         "id": 652864
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:00.045Z",
     "details": null,
@@ -1360347,7 +1360347,7 @@
         "id": 652870
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:00.764Z",
     "details": null,
@@ -1361393,7 +1361393,7 @@
         "id": 652927
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:01.484Z",
     "details": null,
@@ -1363745,7 +1363745,7 @@
         "id": 653040
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:02.203Z",
     "details": null,
@@ -1363763,7 +1363763,7 @@
         "id": 653042
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:02.923Z",
     "details": null,
@@ -1377393,7 +1377393,7 @@
         "id": 653645
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:03.644Z",
     "details": null,
@@ -1394260,7 +1394260,7 @@
         "id": 664341
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:05.163Z",
     "details": null,
@@ -1394296,7 +1394296,7 @@
         "id": 664349
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:05.882Z",
     "details": null,
@@ -1394314,7 +1394314,7 @@
         "id": 664351
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:06.598Z",
     "details": null,
@@ -1394332,7 +1394332,7 @@
         "id": 664353
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:07.323Z",
     "details": null,
@@ -1396258,7 +1396258,7 @@
         "id": 664441
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:08.041Z",
     "details": null,
@@ -1396279,7 +1396279,7 @@
         "id": 664444
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:08.763Z",
     "details": null,
@@ -1401167,7 +1401167,7 @@
         "id": 664632
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:09.484Z",
     "details": null,
@@ -1401191,7 +1401191,7 @@
         "id": 664710
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:10.206Z",
     "details": null,
@@ -1407849,7 +1407849,7 @@
         "id": 664975
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:10.926Z",
     "details": null,
@@ -1409080,7 +1409080,7 @@
         "id": 665047
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-11T11:43:11.646Z",
     "details": null,
@@ -1416537,7 +1416537,7 @@
         "id": 665532
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:01.665Z",
     "details": null,
@@ -1424717,7 +1424717,7 @@
         "id": 666323
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:02.327Z",
     "details": null,
@@ -1433944,7 +1433944,7 @@
         "id": 666735
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:02.990Z",
     "details": null,
@@ -1433962,7 +1433962,7 @@
         "id": 666737
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:03.651Z",
     "details": null,
@@ -1435147,7 +1435147,7 @@
         "id": 666935
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:04.314Z",
     "details": null,
@@ -1447492,7 +1447492,7 @@
         "id": 667423
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:04.974Z",
     "details": null,
@@ -1466402,7 +1466402,7 @@
         "id": 668474
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:05.634Z",
     "details": null,
@@ -1482268,7 +1482268,7 @@
         "id": 669027
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:06.294Z",
     "details": null,
@@ -1486119,7 +1486119,7 @@
         "id": 669145
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:06.956Z",
     "details": null,
@@ -1487578,7 +1487578,7 @@
         "id": 669260
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:07.617Z",
     "details": null,
@@ -1487608,7 +1487608,7 @@
         "id": 669266
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:09.105Z",
     "details": null,
@@ -1488303,7 +1488303,7 @@
         "id": 669291
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:09.765Z",
     "details": null,
@@ -1490747,7 +1490747,7 @@
         "id": 669409
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:10.428Z",
     "details": null,
@@ -1490765,7 +1490765,7 @@
         "id": 669411
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:11.087Z",
     "details": null,
@@ -1493304,7 +1493304,7 @@
         "id": 669562
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:11.750Z",
     "details": null,
@@ -1497232,7 +1497232,7 @@
         "id": 669808
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:12.409Z",
     "details": null,
@@ -1497447,7 +1497447,7 @@
         "id": 669817
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:13.073Z",
     "details": null,
@@ -1503072,7 +1503072,7 @@
         "id": 670018
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:13.734Z",
     "details": null,
@@ -1509319,7 +1509319,7 @@
         "id": 670310
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:14.396Z",
     "details": null,
@@ -1509839,7 +1509839,7 @@
         "id": 670337
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:15.059Z",
     "details": null,
@@ -1518142,7 +1518142,7 @@
         "id": 670806
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:16.546Z",
     "details": null,
@@ -1519357,7 +1519357,7 @@
         "id": 670857
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:17.210Z",
     "details": null,
@@ -1524510,7 +1524510,7 @@
         "id": 671000
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:17.871Z",
     "details": null,
@@ -1525610,7 +1525610,7 @@
         "id": 671030
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:18.532Z",
     "details": null,
@@ -1529869,7 +1529869,7 @@
         "id": 671239
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:19.193Z",
     "details": null,
@@ -1529884,7 +1529884,7 @@
         "id": 671240
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:19.854Z",
     "details": null,
@@ -1532040,7 +1532040,7 @@
         "id": 671319
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:20.517Z",
     "details": null,
@@ -1532076,7 +1532076,7 @@
         "id": 671327
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:21.179Z",
     "details": null,
@@ -1532100,7 +1532100,7 @@
         "id": 671331
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:21.841Z",
     "details": null,
@@ -1532741,7 +1532741,7 @@
         "id": 671356
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T05:21:22.504Z",
     "details": null,
@@ -1535006,7 +1535006,7 @@
         "id": 671465
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:17.627Z",
     "details": null,
@@ -1537915,7 +1537915,7 @@
         "id": 671680
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:18.287Z",
     "details": null,
@@ -1538127,7 +1538127,7 @@
         "id": 671698
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:18.943Z",
     "details": null,
@@ -1538145,7 +1538145,7 @@
         "id": 671700
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:19.598Z",
     "details": null,
@@ -1538163,7 +1538163,7 @@
         "id": 671702
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:20.256Z",
     "details": null,
@@ -1538187,7 +1538187,7 @@
         "id": 671706
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:20.911Z",
     "details": null,
@@ -1538515,7 +1538515,7 @@
         "id": 671732
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:21.564Z",
     "details": null,
@@ -1538539,7 +1538539,7 @@
         "id": 671736
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:22.220Z",
     "details": null,
@@ -1539482,7 +1539482,7 @@
         "id": 671781
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:22.877Z",
     "details": null,
@@ -1539500,7 +1539500,7 @@
         "id": 671783
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:23.534Z",
     "details": null,
@@ -1539518,7 +1539518,7 @@
         "id": 671785
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:25.410Z",
     "details": null,
@@ -1539536,7 +1539536,7 @@
         "id": 671787
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:26.068Z",
     "details": null,
@@ -1539554,7 +1539554,7 @@
         "id": 671789
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:26.726Z",
     "details": null,
@@ -1539572,7 +1539572,7 @@
         "id": 671793
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:27.383Z",
     "details": null,
@@ -1539599,7 +1539599,7 @@
         "id": 671807
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:28.043Z",
     "details": null,
@@ -1539617,7 +1539617,7 @@
         "id": 671812
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:28.700Z",
     "details": null,
@@ -1539635,7 +1539635,7 @@
         "id": 671814
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:29.358Z",
     "details": null,
@@ -1539653,7 +1539653,7 @@
         "id": 671816
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:30.017Z",
     "details": null,
@@ -1539671,7 +1539671,7 @@
         "id": 671818
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:30.673Z",
     "details": null,
@@ -1539695,7 +1539695,7 @@
         "id": 671822
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:31.329Z",
     "details": null,
@@ -1539719,7 +1539719,7 @@
         "id": 671826
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:33.166Z",
     "details": null,
@@ -1539743,7 +1539743,7 @@
         "id": 671830
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:33.832Z",
     "details": null,
@@ -1539773,7 +1539773,7 @@
         "id": 671836
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:34.491Z",
     "details": null,
@@ -1539791,7 +1539791,7 @@
         "id": 671838
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:35.147Z",
     "details": null,
@@ -1539815,7 +1539815,7 @@
         "id": 671843
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:35.799Z",
     "details": null,
@@ -1539833,7 +1539833,7 @@
         "id": 671845
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:36.455Z",
     "details": null,
@@ -1539851,7 +1539851,7 @@
         "id": 671847
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:37.110Z",
     "details": null,
@@ -1539869,7 +1539869,7 @@
         "id": 671849
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:37.764Z",
     "details": null,
@@ -1539887,7 +1539887,7 @@
         "id": 671851
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:38.419Z",
     "details": null,
@@ -1539905,7 +1539905,7 @@
         "id": 671853
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:39.075Z",
     "details": null,
@@ -1539923,7 +1539923,7 @@
         "id": 671855
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:40.920Z",
     "details": null,
@@ -1539941,7 +1539941,7 @@
         "id": 671857
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:41.574Z",
     "details": null,
@@ -1539959,7 +1539959,7 @@
         "id": 671859
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:42.230Z",
     "details": null,
@@ -1539983,7 +1539983,7 @@
         "id": 671863
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:42.886Z",
     "details": null,
@@ -1540001,7 +1540001,7 @@
         "id": 671865
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:43.541Z",
     "details": null,
@@ -1540019,7 +1540019,7 @@
         "id": 671867
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:44.195Z",
     "details": null,
@@ -1540037,7 +1540037,7 @@
         "id": 671869
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:44.849Z",
     "details": null,
@@ -1540055,7 +1540055,7 @@
         "id": 671871
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:45.503Z",
     "details": null,
@@ -1540091,7 +1540091,7 @@
         "id": 671883
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:46.159Z",
     "details": null,
@@ -1540115,7 +1540115,7 @@
         "id": 671887
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:46.814Z",
     "details": null,
@@ -1540133,7 +1540133,7 @@
         "id": 671889
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:48.884Z",
     "details": null,
@@ -1540151,7 +1540151,7 @@
         "id": 671891
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:49.538Z",
     "details": null,
@@ -1540166,7 +1540166,7 @@
         "id": 671892
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:50.193Z",
     "details": null,
@@ -1540184,7 +1540184,7 @@
         "id": 671894
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:50.847Z",
     "details": null,
@@ -1540202,7 +1540202,7 @@
         "id": 671896
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:51.506Z",
     "details": null,
@@ -1540220,7 +1540220,7 @@
         "id": 671898
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:52.160Z",
     "details": null,
@@ -1540238,7 +1540238,7 @@
         "id": 671900
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:52.814Z",
     "details": null,
@@ -1540256,7 +1540256,7 @@
         "id": 671902
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:53.470Z",
     "details": null,
@@ -1540274,7 +1540274,7 @@
         "id": 671904
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:54.127Z",
     "details": null,
@@ -1540292,7 +1540292,7 @@
         "id": 671909
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:54.782Z",
     "details": null,
@@ -1540310,7 +1540310,7 @@
         "id": 671914
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:56.613Z",
     "details": null,
@@ -1540328,7 +1540328,7 @@
         "id": 671916
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:57.268Z",
     "details": null,
@@ -1540349,7 +1540349,7 @@
         "id": 671919
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:57.923Z",
     "details": null,
@@ -1540373,7 +1540373,7 @@
         "id": 671926
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:58.579Z",
     "details": null,
@@ -1540397,7 +1540397,7 @@
         "id": 671930
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:59.233Z",
     "details": null,
@@ -1540421,7 +1540421,7 @@
         "id": 671935
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:58:59.889Z",
     "details": null,
@@ -1540439,7 +1540439,7 @@
         "id": 671938
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:00.544Z",
     "details": null,
@@ -1540460,7 +1540460,7 @@
         "id": 671941
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:01.201Z",
     "details": null,
@@ -1540484,7 +1540484,7 @@
         "id": 671945
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:01.857Z",
     "details": null,
@@ -1540502,7 +1540502,7 @@
         "id": 671947
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:02.511Z",
     "details": null,
@@ -1540520,7 +1540520,7 @@
         "id": 671949
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:04.344Z",
     "details": null,
@@ -1540547,7 +1540547,7 @@
         "id": 671954
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:05.000Z",
     "details": null,
@@ -1540565,7 +1540565,7 @@
         "id": 671960
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:05.656Z",
     "details": null,
@@ -1540583,7 +1540583,7 @@
         "id": 671965
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:06.312Z",
     "details": null,
@@ -1540601,7 +1540601,7 @@
         "id": 671967
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:06.969Z",
     "details": null,
@@ -1540631,7 +1540631,7 @@
         "id": 671973
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:07.628Z",
     "details": null,
@@ -1540649,7 +1540649,7 @@
         "id": 671982
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:08.284Z",
     "details": null,
@@ -1540670,7 +1540670,7 @@
         "id": 671985
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:08.940Z",
     "details": null,
@@ -1540694,7 +1540694,7 @@
         "id": 671989
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:09.607Z",
     "details": null,
@@ -1540715,7 +1540715,7 @@
         "id": 671994
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:10.263Z",
     "details": null,
@@ -1540745,7 +1540745,7 @@
         "id": 672011
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:12.102Z",
     "details": null,
@@ -1540763,7 +1540763,7 @@
         "id": 672014
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:12.760Z",
     "details": null,
@@ -1540793,7 +1540793,7 @@
         "id": 672020
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:13.415Z",
     "details": null,
@@ -1540811,7 +1540811,7 @@
         "id": 672022
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:14.071Z",
     "details": null,
@@ -1540835,7 +1540835,7 @@
         "id": 672026
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:14.724Z",
     "details": null,
@@ -1540853,7 +1540853,7 @@
         "id": 672028
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:15.380Z",
     "details": null,
@@ -1540871,7 +1540871,7 @@
         "id": 672032
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:16.035Z",
     "details": null,
@@ -1540889,7 +1540889,7 @@
         "id": 672034
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:16.689Z",
     "details": null,
@@ -1540907,7 +1540907,7 @@
         "id": 672036
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:17.345Z",
     "details": null,
@@ -1540931,7 +1540931,7 @@
         "id": 672040
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:18.000Z",
     "details": null,
@@ -1540964,7 +1540964,7 @@
         "id": 672047
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:19.835Z",
     "details": null,
@@ -1541079,7 +1541079,7 @@
         "id": 672057
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:20.490Z",
     "details": null,
@@ -1542678,7 +1542678,7 @@
         "id": 672170
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:21.146Z",
     "details": null,
@@ -1543749,7 +1543749,7 @@
         "id": 672207
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:21.804Z",
     "details": null,
@@ -1551278,7 +1551278,7 @@
         "id": 672633
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:22.459Z",
     "details": null,
@@ -1551302,7 +1551302,7 @@
         "id": 672637
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:23.114Z",
     "details": null,
@@ -1553182,7 +1553182,7 @@
         "id": 672715
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:23.772Z",
     "details": null,
@@ -1553206,7 +1553206,7 @@
         "id": 672719
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:24.427Z",
     "details": null,
@@ -1553230,7 +1553230,7 @@
         "id": 672723
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:25.082Z",
     "details": null,
@@ -1553248,7 +1553248,7 @@
         "id": 672725
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:25.738Z",
     "details": null,
@@ -1554606,7 +1554606,7 @@
         "id": 672909
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:27.581Z",
     "details": null,
@@ -1554630,7 +1554630,7 @@
         "id": 672913
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:28.242Z",
     "details": null,
@@ -1554654,7 +1554654,7 @@
         "id": 672943
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:28.899Z",
     "details": null,
@@ -1556267,7 +1556267,7 @@
         "id": 673019
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:29.555Z",
     "details": null,
@@ -1556700,7 +1556700,7 @@
         "id": 673033
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:30.209Z",
     "details": null,
@@ -1556718,7 +1556718,7 @@
         "id": 673035
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:30.864Z",
     "details": null,
@@ -1558210,7 +1558210,7 @@
         "id": 673105
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:31.518Z",
     "details": null,
@@ -1560847,7 +1560847,7 @@
         "id": 673326
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:32.174Z",
     "details": null,
@@ -1565069,7 +1565069,7 @@
         "id": 673507
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:32.829Z",
     "details": null,
@@ -1581894,7 +1581894,7 @@
         "id": 674062
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:33.485Z",
     "details": null,
@@ -1593062,7 +1593062,7 @@
         "id": 674494
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:35.321Z",
     "details": null,
@@ -1604168,7 +1604168,7 @@
         "id": 674807
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:35.982Z",
     "details": null,
@@ -1604703,7 +1604703,7 @@
         "id": 674843
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:36.638Z",
     "details": null,
@@ -1604724,7 +1604724,7 @@
         "id": 674845
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:37.294Z",
     "details": null,
@@ -1604745,7 +1604745,7 @@
         "id": 674848
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:37.949Z",
     "details": null,
@@ -1604763,7 +1604763,7 @@
         "id": 674851
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:38.607Z",
     "details": null,
@@ -1605759,7 +1605759,7 @@
         "id": 674882
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:39.413Z",
     "details": null,
@@ -1607285,7 +1607285,7 @@
         "id": 674937
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:40.120Z",
     "details": null,
@@ -1607865,7 +1607865,7 @@
         "id": 674955
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:40.776Z",
     "details": null,
@@ -1607883,7 +1607883,7 @@
         "id": 674958
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:41.434Z",
     "details": null,
@@ -1607904,7 +1607904,7 @@
         "id": 674960
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:43.268Z",
     "details": null,
@@ -1607934,7 +1607934,7 @@
         "id": 674967
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:43.924Z",
     "details": null,
@@ -1608046,7 +1608046,7 @@
         "id": 674971
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:44.578Z",
     "details": null,
@@ -1608061,7 +1608061,7 @@
         "id": 674972
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:45.233Z",
     "details": null,
@@ -1608076,7 +1608076,7 @@
         "id": 674973
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:45.889Z",
     "details": null,
@@ -1614297,7 +1614297,7 @@
         "id": 675219
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:46.545Z",
     "details": null,
@@ -1615842,7 +1615842,7 @@
         "id": 675306
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:47.203Z",
     "details": null,
@@ -1618371,7 +1618371,7 @@
         "id": 675404
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:47.862Z",
     "details": null,
@@ -1618389,7 +1618389,7 @@
         "id": 675407
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:48.519Z",
     "details": null,
@@ -1618720,7 +1618720,7 @@
         "id": 675418
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:49.175Z",
     "details": null,
@@ -1622035,7 +1622035,7 @@
         "id": 675562
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:50.999Z",
     "details": null,
@@ -1625912,7 +1625912,7 @@
         "id": 675956
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:51.657Z",
     "details": null,
@@ -1626534,7 +1626534,7 @@
         "id": 675985
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-12T20:59:52.311Z",
     "details": null,
@@ -1631379,7 +1631379,7 @@
         "id": 676265
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:01:56.277Z",
     "details": null,
@@ -1636711,7 +1636711,7 @@
         "id": 676461
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:01:56.933Z",
     "details": null,
@@ -1638688,7 +1638688,7 @@
         "id": 676543
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:01:57.590Z",
     "details": null,
@@ -1638706,7 +1638706,7 @@
         "id": 676568
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:01:58.247Z",
     "details": null,
@@ -1640322,7 +1640322,7 @@
         "id": 676631
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:01:58.901Z",
     "details": null,
@@ -1640534,7 +1640534,7 @@
         "id": 676637
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:01:59.556Z",
     "details": null,
@@ -1640707,7 +1640707,7 @@
         "id": 676650
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:02:00.215Z",
     "details": null,
@@ -1640731,7 +1640731,7 @@
         "id": 676654
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:02:00.872Z",
     "details": null,
@@ -1640767,7 +1640767,7 @@
         "id": 676662
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:02:01.531Z",
     "details": null,
@@ -1640791,7 +1640791,7 @@
         "id": 676666
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:02:02.185Z",
     "details": null,
@@ -1641446,7 +1641446,7 @@
         "id": 676743
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:02:04.083Z",
     "details": null,
@@ -1641464,7 +1641464,7 @@
         "id": 676745
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:02:04.739Z",
     "details": null,
@@ -1641482,7 +1641482,7 @@
         "id": 676773
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-13T09:02:05.396Z",
     "details": null,
