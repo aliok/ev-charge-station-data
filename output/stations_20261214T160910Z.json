@@ -342364,30 +342364,6 @@
     ]
   },
   {
-    "id": 14803935,
-    "lat": 38.4875,
-    "lng": 27.5731,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 633327
-      },
-      {
-        "id": 633329
-      }
-    ]
-  },
-  {
     "id": 14803937,
     "lat": 41.058572,
     "lng": 28.99067,
@@ -342686,27 +342662,6 @@
         "subType": "acType2",
         "socketNumber": "SKT/61098",
         "power": 22
-      }
-    ]
-  },
-  {
-    "id": 14803959,
-    "lat": 41.02783,
-    "lng": 28.97097,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 633361
       }
     ]
   },
@@ -345041,27 +344996,6 @@
         "subType": "dcCcs",
         "socketNumber": "SKT/61411",
         "power": 120
-      }
-    ]
-  },
-  {
-    "id": 14804194,
-    "lat": 37.947886,
-    "lng": 32.495173,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 633922
       }
     ]
   },
@@ -348095,84 +348029,6 @@
         "subType": "dcCcs",
         "socketNumber": "SKT/61806",
         "power": 400
-      }
-    ]
-  },
-  {
-    "id": 14814480,
-    "lat": 38.487599,
-    "lng": 27.575972,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 644597
-      },
-      {
-        "id": 644598
-      },
-      {
-        "id": 644599
-      },
-      {
-        "id": 644600
-      },
-      {
-        "id": 644601
-      },
-      {
-        "id": 644602
-      },
-      {
-        "id": 644603
-      },
-      {
-        "id": 644604
-      },
-      {
-        "id": 644605
-      },
-      {
-        "id": 644606
-      },
-      {
-        "id": 644607
-      }
-    ]
-  },
-  {
-    "id": 14814484,
-    "lat": 41.002189,
-    "lng": 28.956415,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 644614
-      },
-      {
-        "id": 644615
-      },
-      {
-        "id": 644616
       }
     ]
   },
@@ -354145,30 +354001,6 @@
         "subType": "dcCcs",
         "socketNumber": "SKT/62482",
         "power": 180
-      }
-    ]
-  },
-  {
-    "id": 14815063,
-    "lat": 37.9202,
-    "lng": 41.1357,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 645737
-      },
-      {
-        "id": 645738
       }
     ]
   },
@@ -363191,54 +363023,6 @@
     ]
   },
   {
-    "id": 14836044,
-    "lat": 40.248123,
-    "lng": 40.197609,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 647329
-      },
-      {
-        "id": 647330
-      }
-    ]
-  },
-  {
-    "id": 14836045,
-    "lat": 39.913896,
-    "lng": 32.767205,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 647331
-      },
-      {
-        "id": 647336
-      }
-    ]
-  },
-  {
     "id": 14836047,
     "lat": 39.905912,
     "lng": 28.165855,
@@ -369326,30 +369110,6 @@
     ]
   },
   {
-    "id": 14836632,
-    "lat": 36.841423,
-    "lng": 30.59373,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 648583
-      },
-      {
-        "id": 648585
-      }
-    ]
-  },
-  {
     "id": 14836636,
     "lat": 39.833672,
     "lng": 32.5838,
@@ -369624,48 +369384,6 @@
         "subType": "dcCcs",
         "socketNumber": "SKT/64411",
         "power": 400
-      }
-    ]
-  },
-  {
-    "id": 14836644,
-    "lat": 40.267766,
-    "lng": 28.949788,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 648641
-      },
-      {
-        "id": 648642
-      },
-      {
-        "id": 648643
-      },
-      {
-        "id": 648644
-      },
-      {
-        "id": 648645
-      },
-      {
-        "id": 648646
-      },
-      {
-        "id": 648647
-      },
-      {
-        "id": 648648
       }
     ]
   },
@@ -375859,30 +375577,6 @@
         "subType": "dcCcs",
         "socketNumber": "SKT/64945",
         "power": 180
-      }
-    ]
-  },
-  {
-    "id": 14837171,
-    "lat": 40.146681,
-    "lng": 37.775043,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 649696
-      },
-      {
-        "id": 649697
       }
     ]
   },
@@ -491404,35 +491098,59 @@
     "id": 14855303,
     "lat": 40.236451,
     "lng": 29.061628,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Biçen Plaza",
+    "address": "Panayır İstanbul 387/1  Osmangazi/Bursa",
+    "phone": "4440810",
+    "reportUrl": "https://www.aksasarj.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "952581",
+    "operatorTitle": "Aksa Müşteri Çözümleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "AKSA ŞARJ",
+    "cityId": "16",
+    "districtId": "201",
     "sockets": [
       {
-        "id": 678849
+        "id": 678849,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69944",
+        "power": 22
       },
       {
-        "id": 678850
+        "id": 678850,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69946",
+        "power": 22
       },
       {
-        "id": 678851
+        "id": 678851,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69948",
+        "power": 22
       },
       {
-        "id": 678852
+        "id": 678852,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69950",
+        "power": 20
       },
       {
-        "id": 678853
+        "id": 678853,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74545",
+        "power": 160
       },
       {
-        "id": 678854
+        "id": 678854,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74546",
+        "power": 160
       }
     ]
   },
@@ -491440,23 +491158,31 @@
     "id": 14855306,
     "lat": 40.727248,
     "lng": 30.000674,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Kullar Petrol Ofisi",
+    "address": "Ovacık Çuhane 239  Başiskele/Kocaeli",
+    "phone": "08503770999",
+    "reportUrl": "https://www.sepascharge.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1203262",
+    "operatorTitle": "Sepaş Akıllı Çözümler Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Sepaş Akıllı Çözümler Anonim Şirketi",
+    "cityId": "41",
+    "districtId": "544",
     "sockets": [
       {
-        "id": 678861
+        "id": 678861,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74555",
+        "power": 55
       },
       {
-        "id": 678862
+        "id": 678862,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74556",
+        "power": 55
       }
     ]
   },
@@ -491464,20 +491190,24 @@
     "id": 14855307,
     "lat": 37.97847,
     "lng": 32.52003,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Japon Kyoto Prkı",
+    "address": "Kosova Veysel Karani 131/A  Karatay/Konya",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "42",
+    "districtId": "575",
     "sockets": [
       {
-        "id": 678863
+        "id": 678863,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/60590",
+        "power": 22
       }
     ]
   },
@@ -491485,26 +491215,38 @@
     "id": 14855308,
     "lat": 36.9188,
     "lng": 30.67151,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Dokuma Aytoç Petrol Ofisi",
+    "address": "Fabrikalar Namık Kemal 63  Kepez/Antalya",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "7",
+    "districtId": "94",
     "sockets": [
       {
-        "id": 678864
+        "id": 678864,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/59281",
+        "power": 240
       },
       {
-        "id": 678865
+        "id": 678865,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/59282",
+        "power": 240
       },
       {
-        "id": 678866
+        "id": 678866,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/59283",
+        "power": 22
       }
     ]
   },
@@ -491512,32 +491254,52 @@
     "id": 14855309,
     "lat": 39.5828,
     "lng": 32.1609,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Polatlı Total Energies Akaryakıt İstasyonu",
+    "address": "İsalı 46/B  Polatlı/Ankara",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "75",
     "sockets": [
       {
-        "id": 678867
+        "id": 678867,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64782",
+        "power": 180
       },
       {
-        "id": 678868
+        "id": 678868,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64783",
+        "power": 180
       },
       {
-        "id": 678869
+        "id": 678869,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64784",
+        "power": 180
       },
       {
-        "id": 678870
+        "id": 678870,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64785",
+        "power": 180
       },
       {
-        "id": 678871
+        "id": 678871,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64786",
+        "power": 180
       }
     ]
   },
@@ -491545,23 +491307,31 @@
     "id": 14855321,
     "lat": 39.802543,
     "lng": 32.803932,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Yıldırım Port Avm",
+    "address": "Gaziosmanpaşa Ankara 4  Gölbaşı/Ankara",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "66",
     "sockets": [
       {
-        "id": 678876
+        "id": 678876,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74423",
+        "power": 180
       },
       {
-        "id": 678877
+        "id": 678877,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74424",
+        "power": 180
       }
     ]
   },
@@ -491569,20 +491339,24 @@
     "id": 14855326,
     "lat": 40.113391,
     "lng": 37.913011,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Zeplin Mepa Bmw",
+    "address": "Bağcılar 1250 1a  Bağlar/Diyarbakır",
+    "phone": "08504740303",
+    "reportUrl": "https://www.zeplinenerji.com/",
+    "reservationUrl": "https://www.zeplinenerji.com/",
+    "operatorId": "993552",
+    "operatorTitle": "Zeplin Turizm Araç Kiralama Mobilite Ve Enerji Yatırımları Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "ZEPLİN CAR rental",
+    "cityId": "21",
+    "districtId": "263",
     "sockets": [
       {
-        "id": 678885
+        "id": 678885,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74564",
+        "power": 80
       }
     ]
   },
@@ -491590,32 +491364,52 @@
     "id": 14855327,
     "lat": 38.248511,
     "lng": 27.123021,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Zeplin Mia Garden",
+    "address": "Barbaros 387  Menderes/İzmir",
+    "phone": "08504740303",
+    "reportUrl": "https://www.zeplinenerji.com/",
+    "reservationUrl": "https://www.zeplinenerji.com/",
+    "operatorId": "993552",
+    "operatorTitle": "Zeplin Turizm Araç Kiralama Mobilite Ve Enerji Yatırımları Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "ZEPLİN CAR rental",
+    "cityId": "35",
+    "districtId": "474",
     "sockets": [
       {
-        "id": 678886
+        "id": 678886,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74565",
+        "power": 120
       },
       {
-        "id": 678887
+        "id": 678887,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74566",
+        "power": 120
       },
       {
-        "id": 678888
+        "id": 678888,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74567",
+        "power": 11
       },
       {
-        "id": 678889
+        "id": 678889,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74568",
+        "power": 11
       },
       {
-        "id": 678890
+        "id": 678890,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74569",
+        "power": 11
       }
     ]
   },
@@ -491623,23 +491417,31 @@
     "id": 14855330,
     "lat": 40.986806,
     "lng": 28.790917,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Gülsoy Oto Florya",
+    "address": "Şenlikköy Akasya 22  Bakırköy/İstanbul",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "34",
+    "districtId": "421",
     "sockets": [
       {
-        "id": 678894
+        "id": 678894,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74573",
+        "power": 120
       },
       {
-        "id": 678895
+        "id": 678895,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74574",
+        "power": 120
       }
     ]
   },
@@ -491647,29 +491449,45 @@
     "id": 14855331,
     "lat": 36.856806,
     "lng": 30.738917,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "The Marmara, Antalya",
+    "address": "Şirinyalı 102  Muratpaşa/Antalya",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "7",
+    "districtId": "99",
     "sockets": [
       {
-        "id": 678896
+        "id": 678896,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74575",
+        "power": 120
       },
       {
-        "id": 678897
+        "id": 678897,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74576",
+        "power": 120
       },
       {
-        "id": 678898
+        "id": 678898,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74577",
+        "power": 120
       },
       {
-        "id": 678899
+        "id": 678899,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74578",
+        "power": 120
       }
     ]
   },
@@ -491677,29 +491495,45 @@
     "id": 14855334,
     "lat": 41.109344,
     "lng": 28.986532,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Vadistanbul Yeşil Otopark 2",
+    "address": "Ayazağa Cendere Yolu 109a  Sarıyer/İstanbul",
+    "phone": "02125711355",
+    "reportUrl": "https://www.efish.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1039920",
+    "operatorTitle": "Artaş Enerji Yatırımları Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "efish",
+    "cityId": "34",
+    "districtId": "443",
     "sockets": [
       {
-        "id": 678900
+        "id": 678900,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74580",
+        "power": 40
       },
       {
-        "id": 678901
+        "id": 678901,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74581",
+        "power": 40
       },
       {
-        "id": 678902
+        "id": 678902,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74582",
+        "power": 40
       },
       {
-        "id": 678903
+        "id": 678903,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74583",
+        "power": 40
       }
     ]
   },
@@ -491707,23 +491541,31 @@
     "id": 14855338,
     "lat": 37.596,
     "lng": 36.851,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Nişantaşı 1",
+    "address": "Üngüt  Onikişubat/Kahramanmaraş",
+    "phone": "08505320447",
+    "reportUrl": "https://greenwatt.io/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1415413",
+    "operatorTitle": "Gwesi Elektrikli Şarj İstasyonları Ve Enerji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Greenwatt",
+    "cityId": "46",
+    "districtId": "984",
     "sockets": [
       {
-        "id": 678907
+        "id": 678907,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74587",
+        "power": 180
       },
       {
-        "id": 678908
+        "id": 678908,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74588",
+        "power": 180
       }
     ]
   },
@@ -491731,26 +491573,38 @@
     "id": 14855339,
     "lat": 37.60042,
     "lng": 36.888931,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Demkay Sitesi Otoparkı",
+    "address": "Hürriyet 34034 19/13  Onikişubat/Kahramanmaraş",
+    "phone": "0850 302 71 09",
+    "reportUrl": "https://greenwatt.io/",
+    "reservationUrl": "https://greenwatt.io/",
+    "operatorId": "1415413",
+    "operatorTitle": "Gwesi Elektrikli Şarj İstasyonları Ve Enerji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Greenwatt",
+    "cityId": "46",
+    "districtId": "984",
     "sockets": [
       {
-        "id": 678909
+        "id": 678909,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/67557",
+        "power": 50
       },
       {
-        "id": 678910
+        "id": 678910,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/67558",
+        "power": 50
       },
       {
-        "id": 678911
+        "id": 678911,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74589",
+        "power": 10
       }
     ]
   },
@@ -491758,29 +491612,45 @@
     "id": 14855340,
     "lat": 39.898035,
     "lng": 32.646282,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Yalınkılıç Plaza Bağlıca",
+    "address": "Yeni Bağlıca 75  Etimesgut/Ankara",
+    "phone": "4441453",
+    "reportUrl": "https://www.nevasarj.com/iletisim/",
+    "reservationUrl": "https://www.nevasarj.com/iletisim/",
+    "operatorId": "930960",
+    "operatorTitle": "Neva İç Ve Dış Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "NEVA ŞARJ",
+    "cityId": "6",
+    "districtId": "64",
     "sockets": [
       {
-        "id": 678912
+        "id": 678912,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74026",
+        "power": 120
       },
       {
-        "id": 678913
+        "id": 678913,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74028",
+        "power": 120
       },
       {
-        "id": 678914
+        "id": 678914,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74590",
+        "power": 120
       },
       {
-        "id": 678915
+        "id": 678915,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74591",
+        "power": 120
       }
     ]
   },
@@ -491788,29 +491658,45 @@
     "id": 14855344,
     "lat": 39.783093,
     "lng": 30.510943,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Espark Avm, Eskişehir",
+    "address": "Eskibağlar 21  Tepebaşı/Eskişehir",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "26",
+    "districtId": "340",
     "sockets": [
       {
-        "id": 678927
+        "id": 678927,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/3677",
+        "power": 120
       },
       {
-        "id": 678928
+        "id": 678928,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/3678",
+        "power": 120
       },
       {
-        "id": 678929
+        "id": 678929,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74600",
+        "power": 120
       },
       {
-        "id": 678930
+        "id": 678930,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74601",
+        "power": 120
       }
     ]
   },
@@ -491818,20 +491704,24 @@
     "id": 14855345,
     "lat": 37.083479,
     "lng": 37.421971,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Şahintaş Gaziantep - Volkswagen",
+    "address": "Aydınlar Sani Konukoğlu 229/2  Şehitkamil/Gaziantep",
+    "phone": "444 98 77",
+    "reportUrl": "https://dcharge.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1092971",
+    "operatorTitle": "Doğuş Şarj Sistemleri Pazarlama Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "D-Charge",
+    "cityId": "27",
+    "districtId": "351",
     "sockets": [
       {
-        "id": 678931
+        "id": 678931,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/39943",
+        "power": 22
       }
     ]
   },
@@ -491839,26 +491729,38 @@
     "id": 14855346,
     "lat": 37.083619,
     "lng": 37.421977,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Şahintaş Gaziantep - Cupra",
+    "address": "Aydınlar 229  Şehitkamil/Gaziantep",
+    "phone": "4449877",
+    "reportUrl": "https://dcharge.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1092971",
+    "operatorTitle": "Doğuş Şarj Sistemleri Pazarlama Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "D-Charge",
+    "cityId": "27",
+    "districtId": "351",
     "sockets": [
       {
-        "id": 678932
+        "id": 678932,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/24824",
+        "power": 180
       },
       {
-        "id": 678933
+        "id": 678933,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/24825",
+        "power": 180
       },
       {
-        "id": 678934
+        "id": 678934,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/24826",
+        "power": 22
       }
     ]
   },
@@ -491866,26 +491768,38 @@
     "id": 14855347,
     "lat": 37.915883,
     "lng": 32.519609,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Gökmen Konya - Volkswagen",
+    "address": "Fevzi Çakmak Ankara 192-194  Karatay/Konya",
+    "phone": "444 98 77",
+    "reportUrl": "https://dcharge.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1092971",
+    "operatorTitle": "Doğuş Şarj Sistemleri Pazarlama Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "D-Charge",
+    "cityId": "42",
+    "districtId": "575",
     "sockets": [
       {
-        "id": 678935
+        "id": 678935,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/30279",
+        "power": 180
       },
       {
-        "id": 678936
+        "id": 678936,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/30280",
+        "power": 180
       },
       {
-        "id": 678937
+        "id": 678937,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/30281",
+        "power": 22
       }
     ]
   },
@@ -491893,29 +491807,45 @@
     "id": 14855348,
     "lat": 37.91511,
     "lng": 32.519218,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Attarlar Konya - Audi",
+    "address": "Fevziçakmak 188  Karatay/Konya",
+    "phone": "4449877",
+    "reportUrl": "https://dcharge.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1092971",
+    "operatorTitle": "Doğuş Şarj Sistemleri Pazarlama Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "D-Charge",
+    "cityId": "42",
+    "districtId": "575",
     "sockets": [
       {
-        "id": 678938
+        "id": 678938,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25147",
+        "power": 120
       },
       {
-        "id": 678939
+        "id": 678939,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25148",
+        "power": 120
       },
       {
-        "id": 678940
+        "id": 678940,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/25149",
+        "power": 22
       },
       {
-        "id": 678941
+        "id": 678941,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/25150",
+        "power": 22
       }
     ]
   },
@@ -491923,26 +491853,38 @@
     "id": 14855349,
     "lat": 37.914851,
     "lng": 32.51914,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Attarlar Konya - Cupra",
+    "address": "Fevzi Çakmak  Karatay/Konya",
+    "phone": "4449877",
+    "reportUrl": "https://dcharge.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1092971",
+    "operatorTitle": "Doğuş Şarj Sistemleri Pazarlama Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "D-Charge",
+    "cityId": "42",
+    "districtId": "575",
     "sockets": [
       {
-        "id": 678942
+        "id": 678942,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25151",
+        "power": 180
       },
       {
-        "id": 678943
+        "id": 678943,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25152",
+        "power": 180
       },
       {
-        "id": 678944
+        "id": 678944,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/25153",
+        "power": 22
       }
     ]
   },
@@ -491950,23 +491892,31 @@
     "id": 14855355,
     "lat": 38.670957,
     "lng": 29.425011,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Özdilek Uşak Avm",
+    "address": "Fevzi Çakmak 2  Merkez/Uşak",
+    "phone": "0850 203 82 58",
+    "reportUrl": "https://gioev.com/destek",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1004808",
+    "operatorTitle": "Gioev Şarj İstasyonları İşletmeleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "GIOEV",
+    "cityId": "64",
+    "districtId": "840",
     "sockets": [
       {
-        "id": 678945
+        "id": 678945,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74602",
+        "power": 200
       },
       {
-        "id": 678946
+        "id": 678946,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74603",
+        "power": 200
       }
     ]
   },
@@ -491974,23 +491924,31 @@
     "id": 14855365,
     "lat": 38.44553,
     "lng": 42.15582,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Atatürk Bulvarı",
+    "address": "Beşminare  Merkez/Bitlis",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "13",
+    "districtId": "166",
     "sockets": [
       {
-        "id": 678967
+        "id": 678967,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12747",
+        "power": 180
       },
       {
-        "id": 678968
+        "id": 678968,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12748",
+        "power": 180
       }
     ]
   },
@@ -491998,23 +491956,31 @@
     "id": 14855366,
     "lat": 41.289,
     "lng": 27.9909,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Hampton By Hilton Çerkezköy",
+    "address": "İstasyon Cengiz Topel 121  Çerkezköy/Tekirdağ",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "59",
+    "districtId": "785",
     "sockets": [
       {
-        "id": 678969
+        "id": 678969,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/26185",
+        "power": 180
       },
       {
-        "id": 678970
+        "id": 678970,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/26186",
+        "power": 180
       }
     ]
   },
@@ -492022,41 +491988,73 @@
     "id": 14855367,
     "lat": 37.584502,
     "lng": 36.868997,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Kmbb Enerji Tekerek",
+    "address": "Haydarbey 32050.  Onikişubat/Kahramanmaraş",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "46",
+    "districtId": "984",
     "sockets": [
       {
-        "id": 678971
+        "id": 678971,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63168",
+        "power": 400
       },
       {
-        "id": 678972
+        "id": 678972,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63169",
+        "power": 400
       },
       {
-        "id": 678973
+        "id": 678973,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63170",
+        "power": 400
       },
       {
-        "id": 678974
+        "id": 678974,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63171",
+        "power": 400
       },
       {
-        "id": 678975
+        "id": 678975,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63172",
+        "power": 400
       },
       {
-        "id": 678976
+        "id": 678976,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63173",
+        "power": 400
       },
       {
-        "id": 678977
+        "id": 678977,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63174",
+        "power": 400
       },
       {
-        "id": 678978
+        "id": 678978,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/63175",
+        "power": 400
       }
     ]
   },
@@ -492064,29 +492062,45 @@
     "id": 14855368,
     "lat": 40.964091,
     "lng": 28.800688,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Aqua Florya Açık Otopark",
+    "address": "Şenlikköy Halkalı 93/1  Bakırköy/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "421",
     "sockets": [
       {
-        "id": 678979
+        "id": 678979,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36388",
+        "power": 180
       },
       {
-        "id": 678980
+        "id": 678980,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36389",
+        "power": 180
       },
       {
-        "id": 678981
+        "id": 678981,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36390",
+        "power": 180
       },
       {
-        "id": 678982
+        "id": 678982,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36391",
+        "power": 180
       }
     ]
   },
@@ -492094,23 +492108,31 @@
     "id": 14855369,
     "lat": 39.953046,
     "lng": 32.697987,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Çitlekçi Gersan",
+    "address": "Batı Sitesi İstanbul Yolu 468/A  Yenimahalle/Ankara",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "78",
     "sockets": [
       {
-        "id": 678983
+        "id": 678983,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/32236",
+        "power": 22
       },
       {
-        "id": 678984
+        "id": 678984,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/32237",
+        "power": 22
       }
     ]
   },
@@ -492118,23 +492140,31 @@
     "id": 14855370,
     "lat": 38.294188,
     "lng": 38.348634,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "İnönü Caddesi",
+    "address": "İnönü İnönü 182  Merkez/Malatya",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "44",
+    "districtId": "610",
     "sockets": [
       {
-        "id": 678985
+        "id": 678985,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12567",
+        "power": 180
       },
       {
-        "id": 678986
+        "id": 678986,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12568",
+        "power": 180
       }
     ]
   },
@@ -492142,23 +492172,31 @@
     "id": 14855371,
     "lat": 40.057088,
     "lng": 32.622313,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Kocalar Kazan Opet Akaryakıt İstasyonu",
+    "address": "Fatih Sultan Mehmet 363  Kahramankazan/Ankara",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "70",
     "sockets": [
       {
-        "id": 678987
+        "id": 678987,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/9389",
+        "power": 180
       },
       {
-        "id": 678988
+        "id": 678988,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/9390",
+        "power": 180
       }
     ]
   },
@@ -492166,23 +492204,31 @@
     "id": 14855372,
     "lat": 40.653203,
     "lng": 35.833289,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Hacılar Meydanı",
+    "address": "Nergiz Elmasiye  Merkez/Amasya",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "5",
+    "districtId": "54",
     "sockets": [
       {
-        "id": 678989
+        "id": 678989,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/23003",
+        "power": 180
       },
       {
-        "id": 678990
+        "id": 678990,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/23005",
+        "power": 180
       }
     ]
   },
@@ -492190,23 +492236,31 @@
     "id": 14855373,
     "lat": 38.626887,
     "lng": 34.721422,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Zübeyde Hanım Caddesi",
+    "address": "350 Evler Yeni Kayseri  Merkez/Nevşehir",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "50",
+    "districtId": "674",
     "sockets": [
       {
-        "id": 678991
+        "id": 678991,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12603",
+        "power": 180
       },
       {
-        "id": 678992
+        "id": 678992,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12604",
+        "power": 180
       }
     ]
   },
@@ -492214,23 +492268,31 @@
     "id": 14855374,
     "lat": 40.564365,
     "lng": 34.946232,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Bıyıkoğlu Park",
+    "address": "Ulukavak Osmancık  Merkez/Çorum",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "19",
+    "districtId": "237",
     "sockets": [
       {
-        "id": 678993
+        "id": 678993,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/21990",
+        "power": 180
       },
       {
-        "id": 678994
+        "id": 678994,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/21991",
+        "power": 180
       }
     ]
   },
@@ -492238,23 +492300,31 @@
     "id": 14855375,
     "lat": 39.765297,
     "lng": 37.055489,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Opet Sidaş Akaryakıt İstasyonu",
+    "address": "Şeyh Şamil Rasim Başar 3  Merkez/Sivas",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "58",
+    "districtId": "772",
     "sockets": [
       {
-        "id": 678995
+        "id": 678995,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/15499",
+        "power": 180
       },
       {
-        "id": 678996
+        "id": 678996,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/15500",
+        "power": 180
       }
     ]
   },
@@ -492262,23 +492332,31 @@
     "id": 14855376,
     "lat": 41.103345,
     "lng": 42.683631,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Aydemirler Akaryakıt İstasyonu",
+    "address": "Gürçayır Kongre 139/A  Merkez/Ardahan",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "75",
+    "districtId": "920",
     "sockets": [
       {
-        "id": 678997
+        "id": 678997,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/27531",
+        "power": 180
       },
       {
-        "id": 678998
+        "id": 678998,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/27532",
+        "power": 180
       }
     ]
   },
@@ -492286,29 +492364,45 @@
     "id": 14855377,
     "lat": 41.6197,
     "lng": 26.6326,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Ramada Hotel & Suites By Wyndham Edirne",
+    "address": "Koca Sinan E5 Karayolu 211  Merkez/Edirne",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "22",
+    "districtId": "284",
     "sockets": [
       {
-        "id": 678999
+        "id": 678999,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36392",
+        "power": 180
       },
       {
-        "id": 679000
+        "id": 679000,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36393",
+        "power": 180
       },
       {
-        "id": 679001
+        "id": 679001,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36394",
+        "power": 22
       },
       {
-        "id": 679002
+        "id": 679002,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36395",
+        "power": 22
       }
     ]
   },
@@ -492316,29 +492410,45 @@
     "id": 14855378,
     "lat": 41.10145,
     "lng": 29.290371,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Bi Mola Reşadiye",
+    "address": "Ömerli Kuzey Marmara Yolu 1/1  Çekmeköy/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "450",
     "sockets": [
       {
-        "id": 679003
+        "id": 679003,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/38772",
+        "power": 180
       },
       {
-        "id": 679004
+        "id": 679004,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/38773",
+        "power": 180
       },
       {
-        "id": 679005
+        "id": 679005,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/38774",
+        "power": 180
       },
       {
-        "id": 679006
+        "id": 679006,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/38775",
+        "power": 180
       }
     ]
   },
@@ -492346,23 +492456,31 @@
     "id": 14855379,
     "lat": 38.1854,
     "lng": 38.3605,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Togg Deneyim Merkezi Malatya",
+    "address": "1.osb 2. Cad. 12  Yeşilyurt/Malatya",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "44",
+    "districtId": "613",
     "sockets": [
       {
-        "id": 679007
+        "id": 679007,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12729",
+        "power": 180
       },
       {
-        "id": 679008
+        "id": 679008,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/12730",
+        "power": 180
       }
     ]
   },
@@ -492370,23 +492488,31 @@
     "id": 14855380,
     "lat": 38.7475,
     "lng": 35.401,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Ommer Otel",
+    "address": "Selimiye 425  Melikgazi/Kayseri",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "38",
+    "districtId": "519",
     "sockets": [
       {
-        "id": 679009
+        "id": 679009,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17886",
+        "power": 180
       },
       {
-        "id": 679010
+        "id": 679010,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17887",
+        "power": 180
       }
     ]
   },
@@ -492394,23 +492520,31 @@
     "id": 14855381,
     "lat": 40.991109,
     "lng": 28.830168,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Airport Avm-1",
+    "address": "Kuleli  Bakırköy/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "421",
     "sockets": [
       {
-        "id": 679011
+        "id": 679011,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25661",
+        "power": 180
       },
       {
-        "id": 679012
+        "id": 679012,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25662",
+        "power": 180
       }
     ]
   },
@@ -492418,29 +492552,45 @@
     "id": 14855382,
     "lat": 40.776,
     "lng": 29.7987,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Körfezpark Ankara Yönü",
+    "address": "Yavuz Sultan Selim 1  Körfez/Kocaeli",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "41",
+    "districtId": "553",
     "sockets": [
       {
-        "id": 679013
+        "id": 679013,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17828",
+        "power": 180
       },
       {
-        "id": 679014
+        "id": 679014,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17829",
+        "power": 180
       },
       {
-        "id": 679015
+        "id": 679015,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17830",
+        "power": 180
       },
       {
-        "id": 679016
+        "id": 679016,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17831",
+        "power": 180
       }
     ]
   },
@@ -492448,23 +492598,31 @@
     "id": 14855383,
     "lat": 37.73246,
     "lng": 33.05499,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Karatay Termal Otel",
+    "address": "İsmail 21867  Karatay/Konya",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "42",
+    "districtId": "575",
     "sockets": [
       {
-        "id": 679017
+        "id": 679017,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17542",
+        "power": 180
       },
       {
-        "id": 679018
+        "id": 679018,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17543",
+        "power": 180
       }
     ]
   },
@@ -492472,23 +492630,31 @@
     "id": 14855384,
     "lat": 41.048462,
     "lng": 29.0769,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Varlık Fonu Merkez Bina",
+    "address": "Muallim Naci Ali Duran  Bahçelievler/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "420",
     "sockets": [
       {
-        "id": 679019
+        "id": 679019,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17492",
+        "power": 180
       },
       {
-        "id": 679020
+        "id": 679020,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/17493",
+        "power": 180
       }
     ]
   },
@@ -492496,29 +492662,45 @@
     "id": 14855385,
     "lat": 41.078153,
     "lng": 29.331622,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Bi Mola Ömerli",
+    "address": "Ömerli Bucak Orman Yolu 2c/1  Çekmeköy/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "450",
     "sockets": [
       {
-        "id": 679021
+        "id": 679021,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/33354",
+        "power": 180
       },
       {
-        "id": 679022
+        "id": 679022,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/33355",
+        "power": 180
       },
       {
-        "id": 679023
+        "id": 679023,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/33360",
+        "power": 180
       },
       {
-        "id": 679024
+        "id": 679024,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/33361",
+        "power": 180
       }
     ]
   },
@@ -492526,29 +492708,45 @@
     "id": 14855386,
     "lat": 41.19577,
     "lng": 28.82579,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Bi Mola Işıklar",
+    "address": "Pirinççi  Eyüpsultan/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "432",
     "sockets": [
       {
-        "id": 679025
+        "id": 679025,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35538",
+        "power": 180
       },
       {
-        "id": 679026
+        "id": 679026,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35539",
+        "power": 180
       },
       {
-        "id": 679027
+        "id": 679027,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35540",
+        "power": 180
       },
       {
-        "id": 679028
+        "id": 679028,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35541",
+        "power": 180
       }
     ]
   },
@@ -492556,29 +492754,45 @@
     "id": 14855387,
     "lat": 41.23466,
     "lng": 28.88821,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Bi Mola Odayeri",
+    "address": "Çiftalan  Eyüpsultan/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "432",
     "sockets": [
       {
-        "id": 679029
+        "id": 679029,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35546",
+        "power": 180
       },
       {
-        "id": 679030
+        "id": 679030,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35547",
+        "power": 180
       },
       {
-        "id": 679031
+        "id": 679031,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35548",
+        "power": 180
       },
       {
-        "id": 679032
+        "id": 679032,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/35549",
+        "power": 180
       }
     ]
   },
@@ -492586,41 +492800,73 @@
     "id": 14855388,
     "lat": 41.110729,
     "lng": 29.038872,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Borsa İstanbul",
+    "address": "Reşitpaşa Borsa İstanbul  Sarıyer/İstanbul",
+    "phone": "0850 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "443",
     "sockets": [
       {
-        "id": 679033
+        "id": 679033,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36825",
+        "power": 180
       },
       {
-        "id": 679034
+        "id": 679034,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/36826",
+        "power": 180
       },
       {
-        "id": 679035
+        "id": 679035,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36827",
+        "power": 22
       },
       {
-        "id": 679036
+        "id": 679036,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36828",
+        "power": 22
       },
       {
-        "id": 679037
+        "id": 679037,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36829",
+        "power": 22
       },
       {
-        "id": 679038
+        "id": 679038,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36830",
+        "power": 22
       },
       {
-        "id": 679039
+        "id": 679039,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36831",
+        "power": 22
       },
       {
-        "id": 679040
+        "id": 679040,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/36832",
+        "power": 22
       }
     ]
   },
@@ -492628,23 +492874,31 @@
     "id": 14855389,
     "lat": 40.971513,
     "lng": 29.067697,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Büyükhanlı Rezidence",
+    "address": "Göztepe Ömerpaşa  Kadıköy/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "436",
     "sockets": [
       {
-        "id": 679041
+        "id": 679041,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/39700",
+        "power": 90
       },
       {
-        "id": 679042
+        "id": 679042,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/39701",
+        "power": 90
       }
     ]
   },
@@ -492652,23 +492906,31 @@
     "id": 14855391,
     "lat": 41.2603,
     "lng": 28.7146,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "İstanbul Havaalanı",
+    "address": "Tayakadın Nuri Demirağ  Arnavutköy/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "417",
     "sockets": [
       {
-        "id": 679068
+        "id": 679068,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/43587",
+        "power": 180
       },
       {
-        "id": 679069
+        "id": 679069,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/43588",
+        "power": 180
       }
     ]
   },
@@ -492676,26 +492938,38 @@
     "id": 14855392,
     "lat": 41.037936,
     "lng": 29.235381,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Sancaktepe İlhan Varank Hastanesi Çekmeköy Ek Hizmet Binası",
+    "address": "Ekşioğlu Saray 103/1  Sancaktepe/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "442",
     "sockets": [
       {
-        "id": 679070
+        "id": 679070,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44537",
+        "power": 22
       },
       {
-        "id": 679071
+        "id": 679071,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44538",
+        "power": 22
       },
       {
-        "id": 679072
+        "id": 679072,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44539",
+        "power": 22
       }
     ]
   },
@@ -492703,23 +492977,31 @@
     "id": 14855393,
     "lat": 40.086455,
     "lng": 33.024239,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Aselsan Akyurt Yerleşkesi",
+    "address": "Balıkhisar Koca Seyit Onbaşı 1/1  Akyurt/Ankara",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "58",
     "sockets": [
       {
-        "id": 679073
+        "id": 679073,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44548",
+        "power": 22
       },
       {
-        "id": 679074
+        "id": 679074,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44549",
+        "power": 22
       }
     ]
   },
@@ -492727,29 +493009,45 @@
     "id": 14855395,
     "lat": 39.717386,
     "lng": 32.815691,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Aselsan Gölbaşı Yerleşkesi",
+    "address": "Oğulbey Oğulbey 1  Gölbaşı/Ankara",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "66",
     "sockets": [
       {
-        "id": 679075
+        "id": 679075,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44550",
+        "power": 22
       },
       {
-        "id": 679076
+        "id": 679076,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44551",
+        "power": 22
       },
       {
-        "id": 679077
+        "id": 679077,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44552",
+        "power": 22
       },
       {
-        "id": 679078
+        "id": 679078,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44553",
+        "power": 22
       }
     ]
   },
@@ -492757,29 +493055,45 @@
     "id": 14855396,
     "lat": 39.964839,
     "lng": 32.764952,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Aselsan Macunköy Yerleşkesi",
+    "address": "Mehmet Akif Ersoy Mehmet Akif Ersoy 16/1  Yenimahalle/Ankara",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "78",
     "sockets": [
       {
-        "id": 679079
+        "id": 679079,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44633",
+        "power": 11
       },
       {
-        "id": 679080
+        "id": 679080,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44634",
+        "power": 11
       },
       {
-        "id": 679081
+        "id": 679081,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44635",
+        "power": 11
       },
       {
-        "id": 679082
+        "id": 679082,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/44636",
+        "power": 11
       }
     ]
   },
@@ -492787,23 +493101,31 @@
     "id": 14855397,
     "lat": 41.072938,
     "lng": 29.016723,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Garanti Bankası Genel Müdürlük",
+    "address": "Nisbetiye Aytar 2  Beşiktaş/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "428",
     "sockets": [
       {
-        "id": 679083
+        "id": 679083,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/45375",
+        "power": 22
       },
       {
-        "id": 679084
+        "id": 679084,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/45376",
+        "power": 22
       }
     ]
   },
@@ -492811,23 +493133,31 @@
     "id": 14855398,
     "lat": 40.85607,
     "lng": 29.28653,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Togg Deneyim Merkezi Pendik",
+    "address": "Güzelyalı Sahil 183  Pendik/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679085
+        "id": 679085,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/45565",
+        "power": 180
       },
       {
-        "id": 679086
+        "id": 679086,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/45566",
+        "power": 180
       }
     ]
   },
@@ -492835,23 +493165,31 @@
     "id": 14855399,
     "lat": 40.868703,
     "lng": 29.28182,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Garanti Bankası Pendik",
+    "address": "Çamçeşme Tersane 15  Pendik/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679087
+        "id": 679087,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/45578",
+        "power": 22
       },
       {
-        "id": 679088
+        "id": 679088,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/45579",
+        "power": 22
       }
     ]
   },
@@ -492859,23 +493197,31 @@
     "id": 14855400,
     "lat": 36.984053,
     "lng": 35.435149,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Mertay Akaryakıt İstasonu",
+    "address": "Yeni 15/B2  Sarıçam/Adana",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "1",
+    "districtId": "8",
     "sockets": [
       {
-        "id": 679089
+        "id": 679089,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/33383",
+        "power": 120
       },
       {
-        "id": 679090
+        "id": 679090,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/33384",
+        "power": 120
       }
     ]
   },
@@ -492883,23 +493229,31 @@
     "id": 14855401,
     "lat": 41.148228,
     "lng": 28.920157,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Kahve Dünyası Kemerburgaz",
+    "address": "Mithatpaşa İstanbul 11  Eyüpsultan/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "432",
     "sockets": [
       {
-        "id": 679091
+        "id": 679091,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42559",
+        "power": 120
       },
       {
-        "id": 679092
+        "id": 679092,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42560",
+        "power": 120
       }
     ]
   },
@@ -492907,23 +493261,31 @@
     "id": 14855402,
     "lat": 40.982647,
     "lng": 28.825385,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Türk Hava Yolları",
+    "address": "Yeşilköy 3/1  Bakırköy/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "421",
     "sockets": [
       {
-        "id": 679093
+        "id": 679093,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/42790",
+        "power": 22
       },
       {
-        "id": 679094
+        "id": 679094,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/42791",
+        "power": 22
       }
     ]
   },
@@ -492931,29 +493293,45 @@
     "id": 14855403,
     "lat": 41.08465,
     "lng": 28.667061,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Vadi Çarşı",
+    "address": "Bahçeşehir Rumeli 432/5  Başakşehir/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "424",
     "sockets": [
       {
-        "id": 679095
+        "id": 679095,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42798",
+        "power": 120
       },
       {
-        "id": 679096
+        "id": 679096,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42799",
+        "power": 120
       },
       {
-        "id": 679097
+        "id": 679097,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42800",
+        "power": 120
       },
       {
-        "id": 679098
+        "id": 679098,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42801",
+        "power": 120
       }
     ]
   },
@@ -492961,23 +493339,31 @@
     "id": 14855404,
     "lat": 38.412487,
     "lng": 33.987309,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Mercedes Benz Türkiye",
+    "address": "Cumhuriyet 120. 36  Merkez/Aksaray",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "68",
+    "districtId": "879",
     "sockets": [
       {
-        "id": 679099
+        "id": 679099,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/49787",
+        "power": 160
       },
       {
-        "id": 679100
+        "id": 679100,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/49788",
+        "power": 160
       }
     ]
   },
@@ -492985,20 +493371,24 @@
     "id": 14855405,
     "lat": 41.040342,
     "lng": 29.004424,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Dolmabahçe Sarayı Çalışma Ofisi",
+    "address": "Vişnezade Süleyman Seba 1  Beşiktaş/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "428",
     "sockets": [
       {
-        "id": 679101
+        "id": 679101,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/51084",
+        "power": 22
       }
     ]
   },
@@ -493006,32 +493396,52 @@
     "id": 14855406,
     "lat": 41.129358,
     "lng": 29.06002,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Huber Köşkü",
+    "address": "Tarabya Kalender 25  Sarıyer/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "443",
     "sockets": [
       {
-        "id": 679102
+        "id": 679102,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/51089",
+        "power": 120
       },
       {
-        "id": 679103
+        "id": 679103,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/51090",
+        "power": 120
       },
       {
-        "id": 679104
+        "id": 679104,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/51091",
+        "power": 120
       },
       {
-        "id": 679105
+        "id": 679105,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/51092",
+        "power": 120
       },
       {
-        "id": 679106
+        "id": 679106,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/51093",
+        "power": 22
       }
     ]
   },
@@ -493039,20 +493449,24 @@
     "id": 14855407,
     "lat": 40.956755,
     "lng": 29.097963,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Bostancı Rhiss Hotel",
+    "address": "Bostancı Emin Ali Paşa 118/1  Kadıköy/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "436",
     "sockets": [
       {
-        "id": 679107
+        "id": 679107,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/51492",
+        "power": 22
       }
     ]
   },
@@ -493060,23 +493474,31 @@
     "id": 14855408,
     "lat": 41.026379,
     "lng": 29.128841,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Anadolu Grubu Kapalı Otoparkı",
+    "address": "Fatih Sultan Mehmet Balkan 58  Ümraniye/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "451",
     "sockets": [
       {
-        "id": 679108
+        "id": 679108,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/51494",
+        "power": 120
       },
       {
-        "id": 679109
+        "id": 679109,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/51495",
+        "power": 120
       }
     ]
   },
@@ -493084,38 +493506,66 @@
     "id": 14855409,
     "lat": 41.059888,
     "lng": 29.013701,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Kempinski Residences Balmumcu",
+    "address": "Balmumcu Zincirlikuyu 2  Beşiktaş/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "428",
     "sockets": [
       {
-        "id": 679110
+        "id": 679110,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52063",
+        "power": 11
       },
       {
-        "id": 679111
+        "id": 679111,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52064",
+        "power": 11
       },
       {
-        "id": 679112
+        "id": 679112,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52065",
+        "power": 11
       },
       {
-        "id": 679113
+        "id": 679113,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52066",
+        "power": 11
       },
       {
-        "id": 679114
+        "id": 679114,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52067",
+        "power": 11
       },
       {
-        "id": 679115
+        "id": 679115,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52068",
+        "power": 11
       },
       {
-        "id": 679116
+        "id": 679116,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52069",
+        "power": 11
       }
     ]
   },
@@ -493123,23 +493573,31 @@
     "id": 14855410,
     "lat": 41.054493,
     "lng": 28.949768,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Sütlüce Ak Parti İl Binası",
+    "address": "Sütlüce İmrahor 46  Beyoğlu/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "427",
     "sockets": [
       {
-        "id": 679117
+        "id": 679117,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/52609",
+        "power": 120
       },
       {
-        "id": 679118
+        "id": 679118,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/52610",
+        "power": 120
       }
     ]
   },
@@ -493147,23 +493605,31 @@
     "id": 14855411,
     "lat": 40.934356,
     "lng": 29.139322,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Genç Mercanlar Otomotiv – Mercedes-benz",
+    "address": "Bağlarbaşı Beyaz İnci Çıkmazı 1-a  Maltepe/İstanbul",
+    "phone": "08502020251",
+    "reportUrl": "https://www.enyakit.com.tr/iletisim",
+    "reservationUrl": "https://onelink.to/nqfxmu",
+    "operatorId": "918383",
+    "operatorTitle": "En Yakıt Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "EN YAKIT",
+    "cityId": "34",
+    "districtId": "440",
     "sockets": [
       {
-        "id": 679119
+        "id": 679119,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74606",
+        "power": 320
       },
       {
-        "id": 679120
+        "id": 679120,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74607",
+        "power": 320
       }
     ]
   },
@@ -493171,41 +493637,73 @@
     "id": 14855413,
     "lat": 39.911034,
     "lng": 32.808808,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Damla Petrol",
+    "address": "Söğütözü 120  Çankaya/Ankara",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "80",
     "sockets": [
       {
-        "id": 679121
+        "id": 679121,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53218",
+        "power": 120
       },
       {
-        "id": 679122
+        "id": 679122,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53219",
+        "power": 120
       },
       {
-        "id": 679123
+        "id": 679123,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53220",
+        "power": 120
       },
       {
-        "id": 679124
+        "id": 679124,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53221",
+        "power": 120
       },
       {
-        "id": 679125
+        "id": 679125,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53222",
+        "power": 120
       },
       {
-        "id": 679126
+        "id": 679126,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53223",
+        "power": 120
       },
       {
-        "id": 679127
+        "id": 679127,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53224",
+        "power": 120
       },
       {
-        "id": 679128
+        "id": 679128,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/53225",
+        "power": 120
       }
     ]
   },
@@ -493213,23 +493711,31 @@
     "id": 14855414,
     "lat": 40.918458,
     "lng": 29.318278,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Teknopark İstanbul 10c Blok",
+    "address": "Sanayi Sanayi 1/10c  Pendik/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679129
+        "id": 679129,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/53612",
+        "power": 22
       },
       {
-        "id": 679130
+        "id": 679130,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/53613",
+        "power": 22
       }
     ]
   },
@@ -493237,23 +493743,31 @@
     "id": 14855415,
     "lat": 40.918325,
     "lng": 29.318219,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Teknopark İstanbul 9c Blok",
+    "address": "Sanayi Sanayi 1/9c  Pendik/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679131
+        "id": 679131,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/53614",
+        "power": 22
       },
       {
-        "id": 679132
+        "id": 679132,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/53615",
+        "power": 22
       }
     ]
   },
@@ -493261,29 +493775,45 @@
     "id": 14855416,
     "lat": 40.22184,
     "lng": 28.994369,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Marka Avm Kapalı Otopark",
+    "address": "Odunluk Akademi 6/A  Nilüfer/Bursa",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "16",
+    "districtId": "198",
     "sockets": [
       {
-        "id": 679133
+        "id": 679133,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/54264",
+        "power": 120
       },
       {
-        "id": 679134
+        "id": 679134,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/54265",
+        "power": 120
       },
       {
-        "id": 679135
+        "id": 679135,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/54266",
+        "power": 120
       },
       {
-        "id": 679136
+        "id": 679136,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/54267",
+        "power": 120
       }
     ]
   },
@@ -493291,23 +493821,31 @@
     "id": 14855417,
     "lat": 37.9199,
     "lng": 40.1369,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Petrolcity Avm",
+    "address": "Gültepe 60  Merkez/Batman",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "72",
+    "districtId": "904",
     "sockets": [
       {
-        "id": 679137
+        "id": 679137,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/55789",
+        "power": 180
       },
       {
-        "id": 679138
+        "id": 679138,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/55790",
+        "power": 180
       }
     ]
   },
@@ -493315,23 +493853,31 @@
     "id": 14855418,
     "lat": 40.868375,
     "lng": 29.237781,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Pendik Marina",
+    "address": "Batı Sahil 1  Pendik/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679139
+        "id": 679139,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/56495",
+        "power": 120
       },
       {
-        "id": 679140
+        "id": 679140,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/56496",
+        "power": 120
       }
     ]
   },
@@ -493339,38 +493885,66 @@
     "id": 14855419,
     "lat": 39.918906,
     "lng": 32.799328,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Tobb Etü Teknoloji Fakültesi Otoparkı",
+    "address": "Söğütözü Söğütözü 43  Çankaya/Ankara",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "80",
     "sockets": [
       {
-        "id": 679141
+        "id": 679141,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/56764",
+        "power": 22
       },
       {
-        "id": 679142
+        "id": 679142,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/56765",
+        "power": 22
       },
       {
-        "id": 679143
+        "id": 679143,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/56766",
+        "power": 22
       },
       {
-        "id": 679144
+        "id": 679144,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/56767",
+        "power": 22
       },
       {
-        "id": 679145
+        "id": 679145,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/56768",
+        "power": 22
       },
       {
-        "id": 679146
+        "id": 679146,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/56769",
+        "power": 22
       },
       {
-        "id": 679147
+        "id": 679147,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/56770",
+        "power": 22
       }
     ]
   },
@@ -493378,23 +493952,31 @@
     "id": 14855420,
     "lat": 40.90067,
     "lng": 29.30234,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Heaş Genel Havacılık",
+    "address": "Sanayi Havaalanı  Pendik/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679148
+        "id": 679148,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/57106",
+        "power": 180
       },
       {
-        "id": 679149
+        "id": 679149,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/57107",
+        "power": 180
       }
     ]
   },
@@ -493402,20 +493984,24 @@
     "id": 14855421,
     "lat": 40.90067,
     "lng": 29.30234,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Heaş Genel Müdürlük",
+    "address": "Sanayi Havaalanı  Pendik/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679150
+        "id": 679150,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/54330",
+        "power": 60
       }
     ]
   },
@@ -493423,29 +494009,45 @@
     "id": 14855422,
     "lat": 40.997608,
     "lng": 29.073515,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Emaar Square Avm",
+    "address": "Libadiye Ünalan 88  Üsküdar/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "452",
     "sockets": [
       {
-        "id": 679151
+        "id": 679151,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64436",
+        "power": 120
       },
       {
-        "id": 679152
+        "id": 679152,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64437",
+        "power": 120
       },
       {
-        "id": 679153
+        "id": 679153,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64438",
+        "power": 120
       },
       {
-        "id": 679154
+        "id": 679154,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/64439",
+        "power": 120
       }
     ]
   },
@@ -493453,29 +494055,45 @@
     "id": 14855423,
     "lat": 41.084548,
     "lng": 28.667067,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Vadi Çarşı",
+    "address": "Bahçeşehir 2. Kısım Rumeli  Başakşehir/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "424",
     "sockets": [
       {
-        "id": 679157
+        "id": 679157,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/65209",
+        "power": 120
       },
       {
-        "id": 679158
+        "id": 679158,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/65210",
+        "power": 120
       },
       {
-        "id": 679159
+        "id": 679159,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/65211",
+        "power": 120
       },
       {
-        "id": 679160
+        "id": 679160,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/65212",
+        "power": 120
       }
     ]
   },
@@ -493483,20 +494101,24 @@
     "id": 14855425,
     "lat": 36.214639,
     "lng": 36.136411,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Hatay İl Sağlık Müdürlüğü Personel Otoparkı",
+    "address": "Altınçay Mehmet Kafadar 69  Antakya/Hatay",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "31",
+    "districtId": "979",
     "sockets": [
       {
-        "id": 679165
+        "id": 679165,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/67098",
+        "power": 22
       }
     ]
   },
@@ -493504,35 +494126,59 @@
     "id": 14855426,
     "lat": 39.903021,
     "lng": 32.690037,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Vakıflar Genel Müdürlüğü Açık Otopark",
+    "address": "Erler 340/1  Etimesgut/Ankara",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "64",
     "sockets": [
       {
-        "id": 679166
+        "id": 679166,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69919",
+        "power": 22
       },
       {
-        "id": 679167
+        "id": 679167,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69920",
+        "power": 22
       },
       {
-        "id": 679168
+        "id": 679168,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69921",
+        "power": 22
       },
       {
-        "id": 679169
+        "id": 679169,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69922",
+        "power": 22
       },
       {
-        "id": 679170
+        "id": 679170,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69923",
+        "power": 22
       },
       {
-        "id": 679171
+        "id": 679171,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/70954",
+        "power": 22
       }
     ]
   },
@@ -493540,23 +494186,31 @@
     "id": 14855427,
     "lat": 40.061489,
     "lng": 32.616911,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Kocalar Saray Opet Akaryakıt İstasyonu",
+    "address": "Saray Fatih Sultan Mehmet 101 Be/1  Kahramankazan/Ankara",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "6",
+    "districtId": "70",
     "sockets": [
       {
-        "id": 679172
+        "id": 679172,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/72366",
+        "power": 180
       },
       {
-        "id": 679173
+        "id": 679173,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/72367",
+        "power": 180
       }
     ]
   },
@@ -493564,107 +494218,227 @@
     "id": 14855428,
     "lat": 40.899532,
     "lng": 29.202268,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Siemens Kartal Kampüs",
+    "address": "Esentepe Yakacık 111  Kartal/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "437",
     "sockets": [
       {
-        "id": 679174
+        "id": 679174,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/72863",
+        "power": 160
       },
       {
-        "id": 679175
+        "id": 679175,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/72864",
+        "power": 160
       },
       {
-        "id": 679176
+        "id": 679176,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72865",
+        "power": 22
       },
       {
-        "id": 679177
+        "id": 679177,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72866",
+        "power": 22
       },
       {
-        "id": 679178
+        "id": 679178,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72867",
+        "power": 22
       },
       {
-        "id": 679179
+        "id": 679179,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72868",
+        "power": 22
       },
       {
-        "id": 679180
+        "id": 679180,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72869",
+        "power": 22
       },
       {
-        "id": 679181
+        "id": 679181,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72870",
+        "power": 22
       },
       {
-        "id": 679182
+        "id": 679182,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72871",
+        "power": 22
       },
       {
-        "id": 679183
+        "id": 679183,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72872",
+        "power": 22
       },
       {
-        "id": 679184
+        "id": 679184,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72873",
+        "power": 22
       },
       {
-        "id": 679185
+        "id": 679185,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72874",
+        "power": 22
       },
       {
-        "id": 679186
+        "id": 679186,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72875",
+        "power": 22
       },
       {
-        "id": 679187
+        "id": 679187,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72876",
+        "power": 22
       },
       {
-        "id": 679188
+        "id": 679188,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72877",
+        "power": 22
       },
       {
-        "id": 679189
+        "id": 679189,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72878",
+        "power": 22
       },
       {
-        "id": 679190
+        "id": 679190,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72879",
+        "power": 22
       },
       {
-        "id": 679191
+        "id": 679191,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72880",
+        "power": 22
       },
       {
-        "id": 679192
+        "id": 679192,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72881",
+        "power": 22
       },
       {
-        "id": 679193
+        "id": 679193,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72882",
+        "power": 22
       },
       {
-        "id": 679194
+        "id": 679194,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72883",
+        "power": 22
       },
       {
-        "id": 679195
+        "id": 679195,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72884",
+        "power": 22
       },
       {
-        "id": 679196
+        "id": 679196,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72885",
+        "power": 22
       },
       {
-        "id": 679197
+        "id": 679197,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72886",
+        "power": 22
       },
       {
-        "id": 679198
+        "id": 679198,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72887",
+        "power": 22
       },
       {
-        "id": 679199
+        "id": 679199,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/72888",
+        "power": 22
       },
       {
-        "id": 679200
+        "id": 679200,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73532",
+        "power": 320
       },
       {
-        "id": 679201
+        "id": 679201,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73533",
+        "power": 320
       },
       {
-        "id": 679202
+        "id": 679202,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73534",
+        "power": 320
       },
       {
-        "id": 679203
+        "id": 679203,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73535",
+        "power": 320
       }
     ]
   },
@@ -493672,29 +494446,45 @@
     "id": 14855429,
     "lat": 36.8712,
     "lng": 37.5826,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Lc Waikiki Tekerek",
+    "address": "Vadi 97022. 1  Onikişubat/Kahramanmaraş",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "46",
+    "districtId": "984",
     "sockets": [
       {
-        "id": 679204
+        "id": 679204,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73780",
+        "power": 320
       },
       {
-        "id": 679205
+        "id": 679205,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73781",
+        "power": 320
       },
       {
-        "id": 679206
+        "id": 679206,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73782",
+        "power": 180
       },
       {
-        "id": 679207
+        "id": 679207,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73783",
+        "power": 180
       }
     ]
   },
@@ -493702,23 +494492,31 @@
     "id": 14855431,
     "lat": 41.058768,
     "lng": 41.005883,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Pordanis Hotel",
+    "address": "Aşağıcamlıca 7  Çamlıhemşin/Rize",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "53",
+    "districtId": "709",
     "sockets": [
       {
-        "id": 679334
+        "id": 679334,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74608",
+        "power": 22
       },
       {
-        "id": 679335
+        "id": 679335,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74609",
+        "power": 22
       }
     ]
   },
@@ -493726,23 +494524,31 @@
     "id": 14855432,
     "lat": 40.420892,
     "lng": 29.718454,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "İznik Belediye Binası",
+    "address": "Selçuk Rauf Denktaş 65/A  İznik/Bursa",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "16",
+    "districtId": "205",
     "sockets": [
       {
-        "id": 679336
+        "id": 679336,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74610",
+        "power": 100
       },
       {
-        "id": 679337
+        "id": 679337,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74611",
+        "power": 100
       }
     ]
   },
@@ -493774,26 +494580,38 @@
     "id": 14855434,
     "lat": 41.025515,
     "lng": 29.052411,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Mesa Flora Evleri",
+    "address": "Burhaniye Tunuslu Mahmut Paşa 23a  Üsküdar/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "452",
     "sockets": [
       {
-        "id": 679340
+        "id": 679340,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74614",
+        "power": 22
       },
       {
-        "id": 679341
+        "id": 679341,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74615",
+        "power": 22
       },
       {
-        "id": 679342
+        "id": 679342,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74616",
+        "power": 22
       }
     ]
   },
@@ -493801,20 +494619,24 @@
     "id": 14855436,
     "lat": 41.006108,
     "lng": 29.190772,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Genemek",
+    "address": "Emek Ordu 6/1  Sancaktepe/İstanbul",
+    "phone": "08502016877",
+    "reportUrl": "https://tuncmatikcharge.com/iletisim/",
+    "reservationUrl": "https://tuncmatikcharge.com/iletisim/",
+    "operatorId": "1006519",
+    "operatorTitle": "Tunçmatik Şarj Teknolojileri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "tunçmatik",
+    "cityId": "34",
+    "districtId": "442",
     "sockets": [
       {
-        "id": 679346
+        "id": 679346,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/24196",
+        "power": 22
       }
     ]
   },
@@ -493822,29 +494644,45 @@
     "id": 14855446,
     "lat": 39.8244,
     "lng": 34.8185,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Yimpaş Avm",
+    "address": "Karatepe Polis Okulu  Merkez/Yozgat",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "66",
+    "districtId": "859",
     "sockets": [
       {
-        "id": 679362
+        "id": 679362,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/21648",
+        "power": 180
       },
       {
-        "id": 679363
+        "id": 679363,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/21649",
+        "power": 180
       },
       {
-        "id": 679364
+        "id": 679364,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/21650",
+        "power": 180
       },
       {
-        "id": 679365
+        "id": 679365,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/21651",
+        "power": 180
       }
     ]
   },
@@ -493852,23 +494690,31 @@
     "id": 14855447,
     "lat": 40.967607,
     "lng": 39.837272,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Trabzon Cevahir Avm",
+    "address": "Cumhuriyet 19  Yomra/Trabzon",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "61",
+    "districtId": "814",
     "sockets": [
       {
-        "id": 679366
+        "id": 679366,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/49793",
+        "power": 60
       },
       {
-        "id": 679367
+        "id": 679367,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74617",
+        "power": 60
       }
     ]
   },
@@ -493876,26 +494722,38 @@
     "id": 14855448,
     "lat": 41.078097,
     "lng": 28.249807,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Silivri Devlet Hastanesi",
+    "address": "Yeni Nedim Beyazgül 4  Silivri/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "446",
     "sockets": [
       {
-        "id": 679368
+        "id": 679368,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/45367",
+        "power": 180
       },
       {
-        "id": 679369
+        "id": 679369,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/45368",
+        "power": 180
       },
       {
-        "id": 679370
+        "id": 679370,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/45369",
+        "power": 22
       }
     ]
   },
@@ -493903,20 +494761,24 @@
     "id": 14855449,
     "lat": 41.078097,
     "lng": 28.249807,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Silivri Devlet Hastanesi Başhekimlik",
+    "address": "Yeni Nedim Beyazgül 4  Silivri/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "446",
     "sockets": [
       {
-        "id": 679371
+        "id": 679371,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74618",
+        "power": 22
       }
     ]
   },
@@ -493924,23 +494786,31 @@
     "id": 14855450,
     "lat": 41.087125,
     "lng": 28.75501,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Toger - Kayapark Sakura Evleri 1091,1092",
+    "address": "Güvercintepe 38 39/A  Başakşehir/İstanbul",
+    "phone": "02129800144",
+    "reportUrl": "https://toger.co/contact",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1052460",
+    "operatorTitle": "Mionti Enerji Ve Teknoloji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "TOGER",
+    "cityId": "34",
+    "districtId": "424",
     "sockets": [
       {
-        "id": 679372
+        "id": 679372,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/42107",
+        "power": 10
       },
       {
-        "id": 679373
+        "id": 679373,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/42109",
+        "power": 10
       }
     ]
   },
@@ -493948,20 +494818,24 @@
     "id": 14855451,
     "lat": 41.101494,
     "lng": 28.80367,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Toger -  Emirgan Sitesi 2175",
+    "address": "Başak Ertuğrul Gazi 27 A  Başakşehir/İstanbul",
+    "phone": "(+90) 212 980-0144",
+    "reportUrl": "https://toger.co/contact",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1052460",
+    "operatorTitle": "Mionti Enerji Ve Teknoloji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "TOGER",
+    "cityId": "34",
+    "districtId": "424",
     "sockets": [
       {
-        "id": 679374
+        "id": 679374,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/58506",
+        "power": 4
       }
     ]
   },
@@ -493969,29 +494843,45 @@
     "id": 14855452,
     "lat": 41.091996,
     "lng": 28.654028,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Toger-bahçekent Tual 3",
+    "address": "Bahçeşehir 2. Kısım 1/1  Başakşehir/İstanbul",
+    "phone": "02129800144",
+    "reportUrl": "https://toger.co/contact",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1052460",
+    "operatorTitle": "Mionti Enerji Ve Teknoloji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "TOGER",
+    "cityId": "34",
+    "districtId": "424",
     "sockets": [
       {
-        "id": 679375
+        "id": 679375,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/40326",
+        "power": 22
       },
       {
-        "id": 679376
+        "id": 679376,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/40327",
+        "power": 11
       },
       {
-        "id": 679377
+        "id": 679377,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/40328",
+        "power": 11
       },
       {
-        "id": 679378
+        "id": 679378,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/58787",
+        "power": 11
       }
     ]
   },
@@ -493999,29 +494889,45 @@
     "id": 14855481,
     "lat": 40.423194,
     "lng": 29.2155,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "İmam Aslan Dinlenme Tesisleri, Gemlik",
+    "address": "Cihatlı  Gemlik/Bursa",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "16",
+    "districtId": "190",
     "sockets": [
       {
-        "id": 679499
+        "id": 679499,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/24979",
+        "power": 180
       },
       {
-        "id": 679500
+        "id": 679500,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/24980",
+        "power": 180
       },
       {
-        "id": 679501
+        "id": 679501,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/24981",
+        "power": 180
       },
       {
-        "id": 679502
+        "id": 679502,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/24982",
+        "power": 180
       }
     ]
   },
@@ -494029,47 +494935,87 @@
     "id": 14855482,
     "lat": 40.79526,
     "lng": 29.4425,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Gebze Center Avm, Kocaeli",
+    "address": "Tatlıkuyu 310  Gebze/Kocaeli",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "41",
+    "districtId": "548",
     "sockets": [
       {
-        "id": 679503
+        "id": 679503,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5545",
+        "power": 120
       },
       {
-        "id": 679504
+        "id": 679504,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5546",
+        "power": 120
       },
       {
-        "id": 679505
+        "id": 679505,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5547",
+        "power": 120
       },
       {
-        "id": 679506
+        "id": 679506,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5548",
+        "power": 120
       },
       {
-        "id": 679507
+        "id": 679507,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5549",
+        "power": 120
       },
       {
-        "id": 679508
+        "id": 679508,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5550",
+        "power": 120
       },
       {
-        "id": 679509
+        "id": 679509,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/34014",
+        "power": 180
       },
       {
-        "id": 679510
+        "id": 679510,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/34015",
+        "power": 180
       },
       {
-        "id": 679511
+        "id": 679511,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/34016",
+        "power": 180
       },
       {
-        "id": 679512
+        "id": 679512,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/34017",
+        "power": 180
       }
     ]
   },
@@ -494077,23 +495023,31 @@
     "id": 14855484,
     "lat": 41.00127,
     "lng": 29.10905,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "İfm Ek Hizmet Binası",
+    "address": "Finanskent Finans 9/2  Ümraniye/İstanbul",
+    "phone": "08508087846",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "34",
+    "districtId": "451",
     "sockets": [
       {
-        "id": 679513
+        "id": 679513,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/62135",
+        "power": 22
       },
       {
-        "id": 679514
+        "id": 679514,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/62136",
+        "power": 22
       }
     ]
   },
@@ -494101,23 +495055,31 @@
     "id": 14855487,
     "lat": 38.401352,
     "lng": 27.452746,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Kemalpaşa Belediyesi/Gölet Alanı",
+    "address": "Çiniliköy Küme Evler (binali Yıldırım Millet Bahçesi İçi Yolu  Kemalpaşa/İzmir",
+    "phone": "0850 575 0343",
+    "reportUrl": "https://www.otowatt.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "776489",
+    "operatorTitle": "Aydem Plus Enerji Çözümleri Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "otoWATT",
+    "cityId": "35",
+    "districtId": "470",
     "sockets": [
       {
-        "id": 679524
+        "id": 679524,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74641",
+        "power": 80
       },
       {
-        "id": 679525
+        "id": 679525,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74642",
+        "power": 80
       }
     ]
   },
@@ -494125,23 +495087,31 @@
     "id": 14855488,
     "lat": 38.42911,
     "lng": 27.411291,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Kemalpaşa Belediyesi/Çınar Kavşağı",
+    "address": "Sekiz Eylül İzmir 61  Kemalpaşa/İzmir",
+    "phone": "0850 575 0343",
+    "reportUrl": "https://www.otowatt.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "776489",
+    "operatorTitle": "Aydem Plus Enerji Çözümleri Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "otoWATT",
+    "cityId": "35",
+    "districtId": "470",
     "sockets": [
       {
-        "id": 679526
+        "id": 679526,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74643",
+        "power": 80
       },
       {
-        "id": 679527
+        "id": 679527,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74644",
+        "power": 80
       }
     ]
   },
@@ -494149,23 +495119,31 @@
     "id": 14855489,
     "lat": 40.175896,
     "lng": 28.846107,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "title": "Bursa Uzan Et",
+    "address": "Kayapa İstiklal M.akif Ersoy 20/3  Nilüfer/Bursa",
+    "phone": "0(850) 808 78 46",
+    "reportUrl": "https://trugo.com.tr/contact",
+    "reservationUrl": "https://bit.ly/3Zn9rva",
+    "operatorId": "929964",
+    "operatorTitle": "Trugo Akıllı Şarj Çözümleri Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Trugo",
+    "cityId": "16",
+    "districtId": "198",
     "sockets": [
       {
-        "id": 679528
+        "id": 679528,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/45808",
+        "power": 120
       },
       {
-        "id": 679529
+        "id": 679529,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/45809",
+        "power": 120
       }
     ]
   },
@@ -494173,26 +495151,38 @@
     "id": 14855511,
     "lat": 37.563228,
     "lng": 36.944858,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Toyota Plaza Toymar, Kahramanmaraş",
+    "address": "Mehmet Akif 99/A  Dulkadiroğlu/Kahramanmaraş",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "46",
+    "districtId": "983",
     "sockets": [
       {
-        "id": 679596
+        "id": 679596,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/19851",
+        "power": 150
       },
       {
-        "id": 679597
+        "id": 679597,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/19852",
+        "power": 150
       },
       {
-        "id": 679598
+        "id": 679598,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/19853",
+        "power": 22
       }
     ]
   },
@@ -494200,23 +495190,31 @@
     "id": 14855512,
     "lat": 39.684833,
     "lng": 35.424861,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Aytemiz, Ardıçlar Akaryakıt, Yozgat",
+    "address": "Yeni 13/1-2  Sorgun/Yozgat",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "66",
+    "districtId": "862",
     "sockets": [
       {
-        "id": 679599
+        "id": 679599,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/31976",
+        "power": 120
       },
       {
-        "id": 679600
+        "id": 679600,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/31977",
+        "power": 120
       }
     ]
   },
@@ -494224,23 +495222,31 @@
     "id": 14855513,
     "lat": 36.983139,
     "lng": 35.109133,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Okar Otomotiv, Adana",
+    "address": "Gökçeler Adana - Mersin 1  Seyhan/Adana",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "1",
+    "districtId": "10",
     "sockets": [
       {
-        "id": 679601
+        "id": 679601,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5321",
+        "power": 90
       },
       {
-        "id": 679602
+        "id": 679602,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5322",
+        "power": 90
       }
     ]
   },
@@ -494248,23 +495254,31 @@
     "id": 14855514,
     "lat": 37.645639,
     "lng": 28.029556,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Opet, Kaltun Petrol, Aydın",
+    "address": "Çaltı 732  Çine/Aydın",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "9",
+    "districtId": "125",
     "sockets": [
       {
-        "id": 679603
+        "id": 679603,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/14125",
+        "power": 90
       },
       {
-        "id": 679604
+        "id": 679604,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/14126",
+        "power": 90
       }
     ]
   },
@@ -494272,23 +495286,31 @@
     "id": 14855515,
     "lat": 40.251444,
     "lng": 28.45675,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Oksijen 135 İstanbul Yönü, Karacabey",
+    "address": "Seyran Seyran 599  Karacabey/Bursa",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "16",
+    "districtId": "193",
     "sockets": [
       {
-        "id": 679605
+        "id": 679605,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/34003",
+        "power": 90
       },
       {
-        "id": 679606
+        "id": 679606,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/34004",
+        "power": 90
       }
     ]
   },
@@ -494296,23 +495318,31 @@
     "id": 14855516,
     "lat": 37.826642,
     "lng": 32.409633,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Özkaymak Krom, Konya",
+    "address": "Durunday Dutlu 32  Meram/Konya",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "42",
+    "districtId": "577",
     "sockets": [
       {
-        "id": 679607
+        "id": 679607,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25671",
+        "power": 90
       },
       {
-        "id": 679608
+        "id": 679608,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25672",
+        "power": 90
       }
     ]
   },
@@ -494320,23 +495350,31 @@
     "id": 14855517,
     "lat": 37.039444,
     "lng": 27.415278,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Carrefoursa Bodrum, Muğla",
+    "address": "Yeniköy Kıbrıs Şehitleri 178  Bodrum/Muğla",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "48",
+    "districtId": "650",
     "sockets": [
       {
-        "id": 679609
+        "id": 679609,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25802",
+        "power": 90
       },
       {
-        "id": 679610
+        "id": 679610,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/25803",
+        "power": 90
       }
     ]
   },
@@ -494344,23 +495382,31 @@
     "id": 14855518,
     "lat": 40.524806,
     "lng": 39.378556,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Gümüş Pestil Köme, Gümüşhane",
+    "address": "Gümüşhane-trabzon Yolu Üzeri 13 Km  Merkez/Gümüşhane",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "29",
+    "districtId": "371",
     "sockets": [
       {
-        "id": 679611
+        "id": 679611,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/26698",
+        "power": 60
       },
       {
-        "id": 679612
+        "id": 679612,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/26699",
+        "power": 60
       }
     ]
   },
@@ -494368,23 +495414,31 @@
     "id": 14855519,
     "lat": 40.794917,
     "lng": 29.435306,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "La Bella Clinic'a, Kocaeli",
+    "address": "Tatlıkuyu 1313 2  Gebze/Kocaeli",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "41",
+    "districtId": "548",
     "sockets": [
       {
-        "id": 679613
+        "id": 679613,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5542",
+        "power": 50
       },
       {
-        "id": 679614
+        "id": 679614,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/5543",
+        "power": 50
       }
     ]
   },
@@ -494392,23 +495446,31 @@
     "id": 14855520,
     "lat": 41.292872,
     "lng": 36.244,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Propratik (baki Oto), Samsun",
+    "address": "Toybelen 216  İlkadım/Samsun",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "55",
+    "districtId": "745",
     "sockets": [
       {
-        "id": 679615
+        "id": 679615,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/16388",
+        "power": 60
       },
       {
-        "id": 679616
+        "id": 679616,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/16389",
+        "power": 60
       }
     ]
   },
@@ -494416,23 +495478,31 @@
     "id": 14855521,
     "lat": 38.631556,
     "lng": 34.795667,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Alica Castle House, Kapadokya",
+    "address": "Yukarı Hacı Alibey 45  Merkez/Nevşehir",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "50",
+    "districtId": "674",
     "sockets": [
       {
-        "id": 679617
+        "id": 679617,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42466",
+        "power": 30
       },
       {
-        "id": 679618
+        "id": 679618,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/42467",
+        "power": 30
       }
     ]
   },
@@ -494440,23 +495510,31 @@
     "id": 14855523,
     "lat": 39.884209,
     "lng": 32.758344,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Bilkent Center, Ankara",
+    "address": "Üniversiteler 1597 3  Çankaya/Ankara",
+    "phone": "4448303",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "6",
+    "districtId": "80",
     "sockets": [
       {
-        "id": 679623
+        "id": 679623,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/42646",
+        "power": 11
       },
       {
-        "id": 679624
+        "id": 679624,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/42647",
+        "power": 11
       }
     ]
   },
@@ -494464,23 +495542,31 @@
     "id": 14855525,
     "lat": 40.73752,
     "lng": 30.398003,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Öztürkler Otomotiv- Seat Bayisi",
+    "address": "Yeşiltepe Yanyol 113  Erenler/Sakarya",
+    "phone": "08503770999",
+    "reportUrl": "https://www.sepascharge.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1203262",
+    "operatorTitle": "Sepaş Akıllı Çözümler Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Sepaş Akıllı Çözümler Anonim Şirketi",
+    "cityId": "54",
+    "districtId": "716",
     "sockets": [
       {
-        "id": 679626
+        "id": 679626,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74673",
+        "power": 80
       },
       {
-        "id": 679627
+        "id": 679627,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74674",
+        "power": 80
       }
     ]
   },
@@ -494488,20 +495574,24 @@
     "id": 14855533,
     "lat": 36.902703,
     "lng": 30.759827,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Antalya Ticaret Ve Sanayi Odası",
+    "address": "Göksu 481  Kepez/Antalya",
+    "phone": "+90 850 777 86 58",
+    "reportUrl": "https://www.voltrun.com/iletisim/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1093161",
+    "operatorTitle": "Voltrun Enerji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "VOLTRUN",
+    "cityId": "7",
+    "districtId": "94",
     "sockets": [
       {
-        "id": 679650
+        "id": 679650,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/1952",
+        "power": 22
       }
     ]
   },
@@ -494509,23 +495599,31 @@
     "id": 14855538,
     "lat": 38.434339,
     "lng": 27.404951,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Kemalpaşa Belediyesi/Atatürk Parkı",
+    "address": "Sekiz Eylül Kirazlı 15  Kemalpaşa/İzmir",
+    "phone": "0850 575 0343",
+    "reportUrl": "https://www.otowatt.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "776489",
+    "operatorTitle": "Aydem Plus Enerji Çözümleri Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "otoWATT",
+    "cityId": "35",
+    "districtId": "470",
     "sockets": [
       {
-        "id": 679663
+        "id": 679663,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74688",
+        "power": 80
       },
       {
-        "id": 679664
+        "id": 679664,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74689",
+        "power": 80
       }
     ]
   },
@@ -494533,23 +495631,31 @@
     "id": 14855539,
     "lat": 40.201049,
     "lng": 28.963398,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Mef Ac-2",
+    "address": "Kültür Ömür 13  Nilüfer/Bursa",
+    "phone": "08505320447",
+    "reportUrl": "https://greenwatt.io/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1415413",
+    "operatorTitle": "Gwesi Elektrikli Şarj İstasyonları Ve Enerji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Greenwatt",
+    "cityId": "16",
+    "districtId": "198",
     "sockets": [
       {
-        "id": 679665
+        "id": 679665,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74690",
+        "power": 22
       },
       {
-        "id": 679666
+        "id": 679666,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74691",
+        "power": 11
       }
     ]
   },
@@ -494557,29 +495663,45 @@
     "id": 14855552,
     "lat": 37.76274,
     "lng": 29.102916,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Pamukkale Belediyesi Açık Otopark",
+    "address": "İncilipınar 234  Merkez/Denizli",
+    "phone": "08508113318",
+    "reportUrl": "https://aostechnology.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1040166",
+    "operatorTitle": "Ayhan Teknoloji Ve Otomasyon Çözümleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "AOSTECHNOLOGY",
+    "cityId": "20",
+    "districtId": "255",
     "sockets": [
       {
-        "id": 679680
+        "id": 679680,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/68577",
+        "power": 22
       },
       {
-        "id": 679681
+        "id": 679681,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/68578",
+        "power": 22
       },
       {
-        "id": 679682
+        "id": 679682,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/70477",
+        "power": 22
       },
       {
-        "id": 679683
+        "id": 679683,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/70478",
+        "power": 22
       }
     ]
   },
@@ -494587,20 +495709,24 @@
     "id": 14855553,
     "lat": 40.865795,
     "lng": 29.310803,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Pendik Pınar Park Evleri Ac",
+    "address": "Ahmet Yasevi Zafer 26  Pendik/İstanbul",
+    "phone": "08508113318",
+    "reportUrl": "https://aostechnology.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1040166",
+    "operatorTitle": "Ayhan Teknoloji Ve Otomasyon Çözümleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "AOSTECHNOLOGY",
+    "cityId": "34",
+    "districtId": "441",
     "sockets": [
       {
-        "id": 679684
+        "id": 679684,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/57792",
+        "power": 20
       }
     ]
   },
@@ -494608,23 +495734,31 @@
     "id": 14855556,
     "lat": 40.979361,
     "lng": 28.68043,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "İhlas Marmara Evleri 1 / Ac-2",
+    "address": "Marmara C-28 Blok-3  Beylikdüzü/İstanbul",
+    "phone": "08508113318",
+    "reportUrl": "https://aostechnology.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1040166",
+    "operatorTitle": "Ayhan Teknoloji Ve Otomasyon Çözümleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "AOSTECHNOLOGY",
+    "cityId": "34",
+    "districtId": "426",
     "sockets": [
       {
-        "id": 679685
+        "id": 679685,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/51844",
+        "power": 10
       },
       {
-        "id": 679686
+        "id": 679686,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52206",
+        "power": 10
       }
     ]
   },
@@ -494632,23 +495766,31 @@
     "id": 14855557,
     "lat": 40.979361,
     "lng": 28.68043,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "İhlas Marmara Evleri 1 / Ac-1",
+    "address": "Marmara C-27 Blok-3  Beylikdüzü/İstanbul",
+    "phone": "08508113318",
+    "reportUrl": "https://aostechnology.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1040166",
+    "operatorTitle": "Ayhan Teknoloji Ve Otomasyon Çözümleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "AOSTECHNOLOGY",
+    "cityId": "34",
+    "districtId": "426",
     "sockets": [
       {
-        "id": 679687
+        "id": 679687,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/51842",
+        "power": 10
       },
       {
-        "id": 679688
+        "id": 679688,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/52207",
+        "power": 10
       }
     ]
   },
@@ -494656,23 +495798,31 @@
     "id": 14855564,
     "lat": 36.843089,
     "lng": 30.589137,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Wyndham Garden Konyaaltı",
+    "address": "Sarısu 148 8  Konyaaltı/Antalya",
+    "phone": "+908507778658",
+    "reportUrl": "https://www.voltrun.com",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1093161",
+    "operatorTitle": "Voltrun Enerji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "VOLTRUN",
+    "cityId": "7",
+    "districtId": "95",
     "sockets": [
       {
-        "id": 679697
+        "id": 679697,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/69695",
+        "power": 22
       },
       {
-        "id": 679698
+        "id": 679698,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/74701",
+        "power": 22
       }
     ]
   },
@@ -494680,23 +495830,31 @@
     "id": 14855566,
     "lat": 40.13611,
     "lng": 27.675829,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Ayer Gıda Otopark",
+    "address": "100.yıl 124  Gönen/Balıkesir",
+    "phone": "+908507778658",
+    "reportUrl": "https://www.voltrun.com.tr",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1093161",
+    "operatorTitle": "Voltrun Enerji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "VOLTRUN",
+    "cityId": "10",
+    "districtId": "136",
     "sockets": [
       {
-        "id": 679701
+        "id": 679701,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73582",
+        "power": 120
       },
       {
-        "id": 679702
+        "id": 679702,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73583",
+        "power": 120
       }
     ]
   },
@@ -494704,29 +495862,45 @@
     "id": 14855569,
     "lat": 41.065026,
     "lng": 28.621415,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Zırhlı Market Büyükçekmece",
+    "address": "Çakmaklı Mahallesi Kıdem Sok No:8  Büyükçekmece/İstanbul",
+    "phone": "05059125348",
+    "reportUrl": "https://www.gotedygo.com/bizeulasin",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1091495",
+    "operatorTitle": "Tedy Enerji Ve Teknoloji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "gotedygo",
+    "cityId": "34",
+    "districtId": "429",
     "sockets": [
       {
-        "id": 679703
+        "id": 679703,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/20468",
+        "power": 22
       },
       {
-        "id": 679704
+        "id": 679704,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/20469",
+        "power": 22
       },
       {
-        "id": 679705
+        "id": 679705,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74704",
+        "power": 180
       },
       {
-        "id": 679706
+        "id": 679706,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74705",
+        "power": 180
       }
     ]
   },
@@ -494734,47 +495908,87 @@
     "id": 14855570,
     "lat": 39.9355,
     "lng": 32.6371,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Plug&drive Hub -1",
+    "address": "Ahimesut Mahallesi 1904.cd.  Etimesgut/Ankara",
+    "phone": "5532456918",
+    "reportUrl": "https://www.pgdenergy.com",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1052945",
+    "operatorTitle": "Pgd Enerji Yatırımları Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Plug&drive",
+    "cityId": "6",
+    "districtId": "64",
     "sockets": [
       {
-        "id": 679707
+        "id": 679707,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/40534",
+        "power": 22
       },
       {
-        "id": 679708
+        "id": 679708,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/40535",
+        "power": 22
       },
       {
-        "id": 679709
+        "id": 679709,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/40536",
+        "power": 22
       },
       {
-        "id": 679710
+        "id": 679710,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73647",
+        "power": 480
       },
       {
-        "id": 679711
+        "id": 679711,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73648",
+        "power": 180
       },
       {
-        "id": 679712
+        "id": 679712,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73649",
+        "power": 180
       },
       {
-        "id": 679713
+        "id": 679713,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73650",
+        "power": 180
       },
       {
-        "id": 679714
+        "id": 679714,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73651",
+        "power": 180
       },
       {
-        "id": 679715
+        "id": 679715,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73652",
+        "power": 180
       },
       {
-        "id": 679716
+        "id": 679716,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/73653",
+        "power": 180
       }
     ]
   },
@@ -494782,23 +495996,31 @@
     "id": 14855573,
     "lat": 41.022908,
     "lng": 28.815847,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Hilton Garden Airport",
+    "address": "Yalçın Koreş 14  Bahçelievler/İstanbul",
+    "phone": "5532456918",
+    "reportUrl": "https://www.pgdenergy.com",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1052945",
+    "operatorTitle": "Pgd Enerji Yatırımları Sanayi Ve Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "Plug&drive",
+    "cityId": "34",
+    "districtId": "420",
     "sockets": [
       {
-        "id": 679717
+        "id": 679717,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74713",
+        "power": 120
       },
       {
-        "id": 679718
+        "id": 679718,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74715",
+        "power": 120
       }
     ]
   },
@@ -494926,23 +496148,31 @@
     "id": 14855580,
     "lat": 37.796378,
     "lng": 27.838656,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Güven Otel",
+    "address": "Ovaeymir Muğla Bulvarı  Efeler/Aydın",
+    "phone": "0850 808 86 72",
+    "reportUrl": "https://torasarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "952415",
+    "operatorTitle": "Tora Teknik Hizmetler İşletme Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "TORA",
+    "cityId": "9",
+    "districtId": "975",
     "sockets": [
       {
-        "id": 679739
+        "id": 679739,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74726",
+        "power": 120
       },
       {
-        "id": 679740
+        "id": 679740,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74727",
+        "power": 120
       }
     ]
   },
@@ -494950,23 +496180,31 @@
     "id": 14855581,
     "lat": 40.288133,
     "lng": 38.402103,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Opet, Hancılar Petrol, Giresun",
+    "address": "Bülbül 32/A  Şebinkarahisar/Giresun",
+    "phone": "444 83 03",
+    "reportUrl": "https://esarj.com/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "930848",
+    "operatorTitle": "Eşarj Elektrikli Araçlar Şarj Sistemleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "eşarj",
+    "cityId": "28",
+    "districtId": "367",
     "sockets": [
       {
-        "id": 679741
+        "id": 679741,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/14022",
+        "power": 90
       },
       {
-        "id": 679742
+        "id": 679742,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/14023",
+        "power": 90
       }
     ]
   },
@@ -494974,23 +496212,31 @@
     "id": 14855584,
     "lat": 38.427968,
     "lng": 27.416806,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "Kemalpaşa Belediyesi/Kemalpaşa Otoparkı",
+    "address": "Mehmet Akif Ersoy 157  Kemalpaşa/İzmir",
+    "phone": "0850 575 0343",
+    "reportUrl": "https://www.otowatt.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "776489",
+    "operatorTitle": "Aydem Plus Enerji Çözümleri Ticaret Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "otoWATT",
+    "cityId": "35",
+    "districtId": "470",
     "sockets": [
       {
-        "id": 679743
+        "id": 679743,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74728",
+        "power": 80
       },
       {
-        "id": 679744
+        "id": 679744,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74729",
+        "power": 80
       }
     ]
   },
@@ -494998,29 +496244,45 @@
     "id": 14855586,
     "lat": 41.03375,
     "lng": 28.76819,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "İstasyon 24",
+    "address": "İstasyon Yarımburgaz 31  Küçükçekmece/İstanbul",
+    "phone": "+90 850 777 86 58",
+    "reportUrl": "https://www.voltrun.com",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1093161",
+    "operatorTitle": "Voltrun Enerji Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "VOLTRUN",
+    "cityId": "34",
+    "districtId": "439",
     "sockets": [
       {
-        "id": 679745
+        "id": 679745,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/55728",
+        "power": 11
       },
       {
-        "id": 679746
+        "id": 679746,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/55731",
+        "power": 7
       },
       {
-        "id": 679747
+        "id": 679747,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74730",
+        "power": 70
       },
       {
-        "id": 679748
+        "id": 679748,
+        "type": "dc",
+        "subType": "dcCcs",
+        "socketNumber": "SKT/74731",
+        "power": 70
       }
     ]
   },
@@ -495028,23 +496290,31 @@
     "id": 14855587,
     "lat": 40.980631,
     "lng": 28.679986,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "İhlas Marmara Evleri 1.etap 2.kısım - Cihaz 2",
+    "address": "Marmara  Beylikdüzü/İstanbul",
+    "phone": "08508113318",
+    "reportUrl": "https://aostechnology.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1040166",
+    "operatorTitle": "Ayhan Teknoloji Ve Otomasyon Çözümleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "AOSTECHNOLOGY",
+    "cityId": "34",
+    "districtId": "426",
     "sockets": [
       {
-        "id": 679749
+        "id": 679749,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/47976",
+        "power": 9
       },
       {
-        "id": 679750
+        "id": 679750,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/47977",
+        "power": 9
       }
     ]
   },
@@ -495052,23 +496322,31 @@
     "id": 14855588,
     "lat": 40.980631,
     "lng": 28.679986,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
+    "title": "İhlas Marmara Evleri 1.etap 2.kısım - Cihaz 1",
+    "address": "Marmara  Beylikdüzü/İstanbul",
+    "phone": "08508113318",
+    "reportUrl": "https://aostechnology.com.tr/",
     "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
+    "operatorId": "1040166",
+    "operatorTitle": "Ayhan Teknoloji Ve Otomasyon Çözümleri Anonim Şirketi",
+    "serviceType": "public",
+    "brand": "AOSTECHNOLOGY",
+    "cityId": "34",
+    "districtId": "426",
     "sockets": [
       {
-        "id": 679751
+        "id": 679751,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/47974",
+        "power": 9
       },
       {
-        "id": 679752
+        "id": 679752,
+        "type": "ac",
+        "subType": "acType2",
+        "socketNumber": "SKT/47975",
+        "power": 9
       }
     ]
   }
