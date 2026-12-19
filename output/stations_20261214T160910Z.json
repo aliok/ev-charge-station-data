@@ -459081,45 +459081,6 @@
     ]
   },
   {
-    "id": 14853838,
-    "lat": 41.010615,
-    "lng": 28.814713,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 674929
-      },
-      {
-        "id": 674930
-      },
-      {
-        "id": 674931
-      },
-      {
-        "id": 674932
-      },
-      {
-        "id": 674933
-      },
-      {
-        "id": 674934
-      },
-      {
-        "id": 674935
-      }
-    ]
-  },
-  {
     "id": 14853843,
     "lat": 41.060216,
     "lng": 28.687895,
