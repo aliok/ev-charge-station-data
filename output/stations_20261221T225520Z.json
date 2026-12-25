@@ -423309,54 +423309,6 @@
     ]
   },
   {
-    "id": 14851314,
-    "lat": 37.828683,
-    "lng": 29.595801,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 669278
-      },
-      {
-        "id": 669279
-      },
-      {
-        "id": 669280
-      },
-      {
-        "id": 669281
-      },
-      {
-        "id": 669282
-      },
-      {
-        "id": 669283
-      },
-      {
-        "id": 669284
-      },
-      {
-        "id": 669285
-      },
-      {
-        "id": 669286
-      },
-      {
-        "id": 669287
-      }
-    ]
-  },
-  {
     "id": 14851316,
     "lat": 37.014636,
     "lng": 28.468178,
@@ -434363,30 +434315,6 @@
     ]
   },
   {
-    "id": 14852073,
-    "lat": 38.84475,
-    "lng": 30.743951,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 671194
-      },
-      {
-        "id": 671195
-      }
-    ]
-  },
-  {
     "id": 14852074,
     "lat": 41.210077,
     "lng": 32.656317,
@@ -434582,39 +434510,6 @@
         "subType": "acType2",
         "socketNumber": "SKT/71125",
         "power": 22
-      }
-    ]
-  },
-  {
-    "id": 14852099,
-    "lat": 41.111184,
-    "lng": 28.977048,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 671222
-      },
-      {
-        "id": 671223
-      },
-      {
-        "id": 671224
-      },
-      {
-        "id": 671225
-      },
-      {
-        "id": 671226
       }
     ]
   },
@@ -438223,72 +438118,6 @@
         "subType": "dcCcs",
         "socketNumber": "SKT/71590",
         "power": 160
-      }
-    ]
-  },
-  {
-    "id": 14852585,
-    "lat": 39.869972,
-    "lng": 32.744222,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 672210
-      },
-      {
-        "id": 672211
-      },
-      {
-        "id": 672212
-      },
-      {
-        "id": 672213
-      },
-      {
-        "id": 672214
-      },
-      {
-        "id": 672215
-      },
-      {
-        "id": 672216
-      },
-      {
-        "id": 672217
-      },
-      {
-        "id": 672218
-      },
-      {
-        "id": 672219
-      },
-      {
-        "id": 672220
-      },
-      {
-        "id": 672221
-      },
-      {
-        "id": 672222
-      },
-      {
-        "id": 672223
-      },
-      {
-        "id": 672224
-      },
-      {
-        "id": 672225
       }
     ]
   },
@@ -442975,30 +442804,6 @@
     ]
   },
   {
-    "id": 14853109,
-    "lat": 39.908389,
-    "lng": 41.288882,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 673373
-      },
-      {
-        "id": 673374
-      }
-    ]
-  },
-  {
     "id": 14853112,
     "lat": 40.05618,
     "lng": 28.3638,
@@ -446740,30 +446545,6 @@
         "subType": "acType2",
         "socketNumber": "SKT/47033",
         "power": 22
-      }
-    ]
-  },
-  {
-    "id": 14853369,
-    "lat": 37.9326,
-    "lng": 40.1275,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 673812
-      },
-      {
-        "id": 673813
       }
     ]
   },
@@ -451315,48 +451096,6 @@
         "subType": "dcCcs",
         "socketNumber": "SKT/65502",
         "power": 180
-      }
-    ]
-  },
-  {
-    "id": 14853598,
-    "lat": 41.0034,
-    "lng": 28.8198,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 674467
-      },
-      {
-        "id": 674468
-      },
-      {
-        "id": 674469
-      },
-      {
-        "id": 674470
-      },
-      {
-        "id": 674471
-      },
-      {
-        "id": 674472
-      },
-      {
-        "id": 674473
-      },
-      {
-        "id": 674474
       }
     ]
   },
