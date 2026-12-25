@@ -1121196,7 +1121196,7 @@
         "id": 644849
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-25T09:58:28.261Z",
     "details": null,
@@ -1140433,7 +1140433,7 @@
         "id": 645747
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-25T09:58:29.357Z",
     "details": null,
@@ -1226083,7 +1226083,7 @@
         "id": 650590
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-25T09:58:30.449Z",
     "details": null,
@@ -1227200,7 +1227200,7 @@
         "id": 650712
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-25T09:58:31.544Z",
     "details": null,
@@ -1237185,7 +1237185,7 @@
         "id": 651366
       }
     ],
-    "fetchStatus": "failed",
+    "fetchStatus": "removed",
     "fetchAttempts": 5,
     "lastAttemptTimestamp": "2026-12-25T09:58:32.641Z",
     "details": null,
@@ -1286711,11 +1286711,11 @@
         "id": 653809
       }
     ],
-    "fetchStatus": "failed",
-    "fetchAttempts": 4,
-    "lastAttemptTimestamp": "2026-12-25T09:58:33.728Z",
+    "fetchStatus": "removed",
+    "fetchAttempts": 5,
+    "lastAttemptTimestamp": "2026-12-25T17:10:22.011Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:20.824+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14839280/2026-12-25%2017%3A10%3A20\"}"
   },
   {
     "id": 14839281,
@@ -1293750,11 +1293750,11 @@
         "id": 654047
       }
     ],
-    "fetchStatus": "failed",
-    "fetchAttempts": 4,
-    "lastAttemptTimestamp": "2026-12-25T09:58:34.815Z",
+    "fetchStatus": "removed",
+    "fetchAttempts": 5,
+    "lastAttemptTimestamp": "2026-12-25T17:10:22.705Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:21.530+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14839386/2026-12-25%2017%3A10%3A22\"}"
   },
   {
     "id": 14839387,
@@ -1301085,11 +1301085,11 @@
         "id": 664355
       }
     ],
-    "fetchStatus": "failed",
-    "fetchAttempts": 4,
-    "lastAttemptTimestamp": "2026-12-25T09:58:35.915Z",
+    "fetchStatus": "removed",
+    "fetchAttempts": 5,
+    "lastAttemptTimestamp": "2026-12-25T17:10:23.395Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:22.220+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14849488/2026-12-25%2017%3A10%3A23\"}"
   },
   {
     "id": 14849489,
@@ -1395490,10 +1395490,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 3,
-    "lastAttemptTimestamp": "2026-12-25T09:58:37.002Z",
+    "fetchAttempts": 4,
+    "lastAttemptTimestamp": "2026-12-25T17:10:24.084Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:22.909+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14851314/2026-12-25%2017%3A10%3A23\"}"
   },
   {
     "id": 14851316,
@@ -1433350,10 +1433350,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 3,
-    "lastAttemptTimestamp": "2026-12-25T09:58:38.085Z",
+    "fetchAttempts": 4,
+    "lastAttemptTimestamp": "2026-12-25T17:10:24.776Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:23.600+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14852073/2026-12-25%2017%3A10%3A24\"}"
   },
   {
     "id": 14852074,
@@ -1433988,10 +1433988,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 3,
-    "lastAttemptTimestamp": "2026-12-25T09:58:40.039Z",
+    "fetchAttempts": 4,
+    "lastAttemptTimestamp": "2026-12-25T17:10:25.473Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:24.298+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14852099/2026-12-25%2017%3A10%3A25\"}"
   },
   {
     "id": 14852102,
@@ -1445657,10 +1445657,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 3,
-    "lastAttemptTimestamp": "2026-12-25T09:58:41.128Z",
+    "fetchAttempts": 4,
+    "lastAttemptTimestamp": "2026-12-25T17:10:26.166Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:24.977+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14852585/2026-12-25%2017%3A10%3A25\"}"
   },
   {
     "id": 14852587,
@@ -1461036,10 +1461036,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 3,
-    "lastAttemptTimestamp": "2026-12-25T09:58:42.224Z",
+    "fetchAttempts": 4,
+    "lastAttemptTimestamp": "2026-12-25T17:10:26.856Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:25.683+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14853109/2026-12-25%2017%3A10%3A26\"}"
   },
   {
     "id": 14853112,
@@ -1472681,10 +1472681,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 3,
-    "lastAttemptTimestamp": "2026-12-25T09:58:43.316Z",
+    "fetchAttempts": 4,
+    "lastAttemptTimestamp": "2026-12-25T17:10:27.547Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:26.373+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14853369/2026-12-25%2017%3A10%3A27\"}"
   },
   {
     "id": 14853370,
@@ -1488401,10 +1488401,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 3,
-    "lastAttemptTimestamp": "2026-12-25T09:58:44.416Z",
+    "fetchAttempts": 4,
+    "lastAttemptTimestamp": "2026-12-25T17:10:28.242Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:27.065+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14853598/2026-12-25%2017%3A10%3A28\"}"
   },
   {
     "id": 14853601,
@@ -1574461,10 +1574461,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 2,
-    "lastAttemptTimestamp": "2026-12-25T09:58:45.509Z",
+    "fetchAttempts": 3,
+    "lastAttemptTimestamp": "2026-12-25T17:10:30.193Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:29.017+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855028/2026-12-25%2017%3A10%3A30\"}"
   },
   {
     "id": 14855029,
@@ -1632989,10 +1632989,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 2,
-    "lastAttemptTimestamp": "2026-12-25T09:58:46.595Z",
+    "fetchAttempts": 3,
+    "lastAttemptTimestamp": "2026-12-25T17:10:30.883Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:29.709+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855651/2026-12-25%2017%3A10%3A30\"}"
   },
   {
     "id": 14855653,
@@ -1643185,10 +1643185,10 @@
       }
     ],
     "fetchStatus": "failed",
-    "fetchAttempts": 2,
-    "lastAttemptTimestamp": "2026-12-25T09:58:47.691Z",
+    "fetchAttempts": 3,
+    "lastAttemptTimestamp": "2026-12-25T17:10:31.572Z",
     "details": null,
-    "errorInfo": "HTTP error 403 Forbidden Request - Body: \n<div align=\"center\" style=\"width:100%;height:100%;display:flex;flex-flow:row;align-items:center;justify-content:center;position:relative;top:-20%;\">\n<div style=\"font-size:180px;\">\n        <span style"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T17:10:30.398+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855856/2026-12-25%2017%3A10%3A31\"}"
   },
   {
     "id": 14855857,
