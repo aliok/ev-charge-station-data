@@ -1574460,11 +1574460,11 @@
         "id": 678033
       }
     ],
-    "fetchStatus": "failed",
-    "fetchAttempts": 4,
-    "lastAttemptTimestamp": "2026-12-25T22:04:38.840Z",
+    "fetchStatus": "removed",
+    "fetchAttempts": 5,
+    "lastAttemptTimestamp": "2026-12-26T02:31:28.583Z",
     "details": null,
-    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T22:04:37.289+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855028/2026-12-25%2022%3A04%3A38\"}"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-26T02:31:26.708+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855028/2026-12-26%2002%3A31%3A27\"}"
   },
   {
     "id": 14855029,
@@ -1632988,11 +1632988,11 @@
         "id": 679902
       }
     ],
-    "fetchStatus": "failed",
-    "fetchAttempts": 4,
-    "lastAttemptTimestamp": "2026-12-25T22:04:39.535Z",
+    "fetchStatus": "removed",
+    "fetchAttempts": 5,
+    "lastAttemptTimestamp": "2026-12-26T02:31:29.250Z",
     "details": null,
-    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T22:04:37.976+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855651/2026-12-25%2022%3A04%3A39\"}"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-26T02:31:27.383+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855651/2026-12-26%2002%3A31%3A29\"}"
   },
   {
     "id": 14855653,
@@ -1643184,11 +1643184,11 @@
         "id": 680499
       }
     ],
-    "fetchStatus": "failed",
-    "fetchAttempts": 4,
-    "lastAttemptTimestamp": "2026-12-25T22:04:40.222Z",
+    "fetchStatus": "removed",
+    "fetchAttempts": 5,
+    "lastAttemptTimestamp": "2026-12-26T02:31:29.918Z",
     "details": null,
-    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-25T22:04:38.672+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855856/2026-12-25%2022%3A04%3A40\"}"
+    "errorInfo": "HTTP error 500  - Body: {\"timestamp\":\"2026-12-26T02:31:28.052+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/sarjet/api/stations/id/14855856/2026-12-26%2002%3A31%3A29\"}"
   },
   {
     "id": 14855857,
