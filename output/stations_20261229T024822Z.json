@@ -356690,27 +356690,6 @@
     ]
   },
   {
-    "id": 14836584,
-    "lat": 39.96027,
-    "lng": 32.889988,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 648473
-      }
-    ]
-  },
-  {
     "id": 14836585,
     "lat": 39.855366,
     "lng": 32.661666,
@@ -357030,30 +357009,6 @@
         "subType": "acType2",
         "socketNumber": "SKT/27966",
         "power": 22
-      }
-    ]
-  },
-  {
-    "id": 14836594,
-    "lat": 40.982,
-    "lng": 28.670556,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 648497
-      },
-      {
-        "id": 648498
       }
     ]
   },
@@ -386947,27 +386902,6 @@
     ]
   },
   {
-    "id": 14839421,
-    "lat": 39.985947,
-    "lng": 32.649159,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 654157
-      }
-    ]
-  },
-  {
     "id": 14839422,
     "lat": 40.00773,
     "lng": 32.613935,
@@ -389791,57 +389725,6 @@
         "subType": "acType2",
         "socketNumber": "SKT/67444",
         "power": 22
-      }
-    ]
-  },
-  {
-    "id": 14849546,
-    "lat": 40.94777,
-    "lng": 29.123401,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 664557
-      },
-      {
-        "id": 664558
-      },
-      {
-        "id": 664559
-      },
-      {
-        "id": 664560
-      }
-    ]
-  },
-  {
-    "id": 14849547,
-    "lat": 40.947936,
-    "lng": 29.121176,
-    "title": null,
-    "address": null,
-    "phone": null,
-    "reportUrl": null,
-    "reservationUrl": null,
-    "operatorId": null,
-    "operatorTitle": null,
-    "serviceType": null,
-    "brand": null,
-    "cityId": null,
-    "districtId": null,
-    "sockets": [
-      {
-        "id": 664561
       }
     ]
   },
